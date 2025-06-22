@@ -90,24 +90,43 @@ void seeIndex (Contact contacts[])
 }
 void PhoneBook::searchContacts()
 {
-    std::cout << std::setw(10) << "Index" << "|";
-    std::cout << std::setw(10) << "Firstname" << "|";
-    std::cout << std::setw(10) << "Lastname" << "|";
-    std::cout << std::setw(10) << "Nickname" << std::endl;
-
+	bool has_contacts = false;
     int i = 0;
 
-    while(i < 8)
+	while(i < 8)
     {
         if (!contacts[i].getFirstName().empty()) {
-            std::cout << std::setw(10) << i << "|";
-            std::cout << std::setw(10) << truncateInput(contacts[i].getFirstName()) << "|";
-            std::cout << std::setw(10) << truncateInput(contacts[i].getLastName()) << "|";
-            std::cout << std::setw(10) << truncateInput(contacts[i].getNickName()) << std::endl;
+            has_contacts = true;
+            break;
         }
         i++;
     }
-	seeIndex(contacts);
+
+	if(has_contacts == true)
+	{
+		std::cout << std::setw(10) << "Index" << "|";
+		std::cout << std::setw(10) << "Firstname" << "|";
+		std::cout << std::setw(10) << "Lastname" << "|";
+		std::cout << std::setw(10) << "Nickname" << std::endl;
+
+		while(i < 8)
+		{	
+			if (!contacts[i].getFirstName().empty())
+			{
+				std::cout << std::setw(10) << i << "|";
+				std::cout << std::setw(10) << truncateInput(contacts[i].getFirstName()) << "|";
+				std::cout << std::setw(10) << truncateInput(contacts[i].getLastName()) << "|";
+				std::cout << std::setw(10) << truncateInput(contacts[i].getNickName()) << std::endl;
+			}
+			i++;
+		}
+		seeIndex(contacts);
+	}
+	else
+	{
+		std::cout << "Not contact yet" << std::endl;
+	}
+    
 }
 
 void PhoneBook::exitProgram()
