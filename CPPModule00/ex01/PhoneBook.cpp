@@ -90,19 +90,13 @@ void seeIndex (Contact contacts[])
 }
 void PhoneBook::searchContacts()
 {
-	bool has_contacts = false;
     int i = 0;
 
-	while(i < 8)
-    {
-        if (!contacts[i].getFirstName().empty()) {
-            has_contacts = true;
-            break;
-        }
-        i++;
+    if (contacts[0].getFirstName().empty()) {
+        std::cout << "No contacts yet" << std::endl;
+        return;
     }
-
-	if(has_contacts == true)
+	else
 	{
 		std::cout << std::setw(10) << "Index" << "|";
 		std::cout << std::setw(10) << "Firstname" << "|";
@@ -121,10 +115,6 @@ void PhoneBook::searchContacts()
 			i++;
 		}
 		seeIndex(contacts);
-	}
-	else
-	{
-		std::cout << "Not contact yet" << std::endl;
 	}
     
 }
