@@ -73,7 +73,12 @@ void seeIndex (Contact contacts[])
 	std::string input;
 	std::getline(std::cin, input);
 
-	int index = atoi(input.c_str());
+	if (!std::isdigit(input[0])) {
+        std::cout << "Invalid input, enter a number" << std::endl;
+        return;
+    }
+
+	int index = input[0] - '0';
 
 	if(index >= 0 && index < 8 && !contacts[index].getFirstName().empty())
 	{
