@@ -1,0 +1,30 @@
+Hoy es tu primer día en GlobalBanksters United. Después de pasar exitosamente las pruebas de
+reclutamiento (gracias a algunos trucos de Microsoft Office que te mostró un amigo), te uniste
+al equipo de desarrollo. También sabes que el reclutador quedó impresionado por lo rápido que instalaste
+Adobe Reader. Ese pequeño extra marcó toda la diferencia y te ayudó a vencer a todos tus
+oponentes (también conocidos como los otros solicitantes): ¡lo lograste!
+
+De cualquier manera, tu manager acaba de darte algo de trabajo que hacer. Tu primera tarea es recrear un
+archivo perdido. Algo salió mal y un archivo fuente fue eliminado por error. Desafortunadamente,
+tus colegas no saben qué es Git y usan llaves USB para compartir código. En este punto, tendría
+sentido abandonar este lugar ahora mismo. Sin embargo, decides quedarte. ¡Desafío
+aceptado!
+
+Tus compañeros desarrolladores te dan un montón de archivos. Compilar tests.cpp revela que
+el archivo faltante es Account.cpp. Por suerte, el archivo de cabecera Account.hpp fue guardado.
+También hay un archivo de log. Tal vez podrías usarlo para entender cómo fue implementada la clase
+Account.
+
+Comienzas a recrear el archivo Account.cpp. En solo unos minutos, codificas unas
+líneas de C++ puro y genial. Después de un par de compilaciones fallidas, tu programa pasa
+las pruebas. Su salida coincide perfectamente con la guardada en el archivo de log (excepto por los
+timestamps que obviamente diferirán ya que las pruebas guardadas en el archivo de log fueron ejecutadas
+antes de que fueras contratado).
+
+¡Maldita sea, eres impresionante!
+
+El orden en el que se llaman los destructores puede diferir dependiendo de
+tu compilador/sistema operativo. Así que tus destructores pueden ser llamados en
+orden inverso.
+
+Completar el ejercicio 02 no es obligatorio para pasar este módulo

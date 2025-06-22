@@ -1,0 +1,48 @@
+¡Bienvenido a los años 80 y su increíble tecnología! Escribe un programa que se comporte como un software de agenda telefónica cutre pero genial.
+
+Tienes que implementar dos clases:
+
+• PhoneBook
+  ◦ Tiene un array de contactos.
+  ◦ Puede almacenar un máximo de 8 contactos. Si el usuario intenta agregar un 9º contacto,
+  reemplaza el más antiguo por el nuevo.
+  ◦ Ten en cuenta que la asignación dinámica está prohibida.
+
+• Contact
+    ◦ Representa un contacto de la agenda telefónica.
+
+
+En tu código, la agenda telefónica debe ser instanciada como una instancia de la clase PhoneBook.
+Lo mismo para los contactos. Cada uno de ellos debe ser instanciado como una instancia
+de la clase Contact. Eres libre de diseñar las clases como quieras, pero ten en cuenta que
+cualquier cosa que siempre se use dentro de una clase es privada, y que cualquier cosa que pueda
+ser usada fuera de una clase es pública.
+
+Al iniciar el programa, la agenda telefónica está vacía y se le pide al usuario que ingrese uno
+de tres comandos. El programa solo acepta ADD, SEARCH y EXIT.
+
+• ADD: guardar un nuevo contacto
+    ◦ Si el usuario ingresa este comando, se le solicita que ingrese la información
+    del nuevo contacto campo por campo. Una vez que todos los campos hayan sido completados,
+    agrega el contacto a la agenda telefónica.
+    ◦ Los campos del contacto son: nombre, apellido, apodo, número de teléfono, y
+    secreto más oscuro. Un contacto guardado no puede tener campos vacíos.
+    
+• SEARCH: mostrar un contacto específico
+    ◦ Muestra los contactos guardados como una lista de 4 columnas: índice, nombre,
+    apellido y apodo.
+    ◦ Cada columna debe tener exactamente 10 caracteres de ancho. Un carácter de tubería ('|') las separa.
+    El texto debe estar alineado a la derecha. Si el texto es más largo que la columna,
+    debe ser truncado y el último carácter visible debe ser reemplazado por un
+    punto ('.').
+    ◦ Luego, solicita al usuario nuevamente el índice de la entrada a mostrar. Si el índice
+    está fuera de rango o es incorrecto, define un comportamiento relevante. De lo contrario, muestra la
+    información del contacto, un campo por línea.
+    
+• EXIT
+    ◦ El programa se cierra y los contactos se pierden para siempre!
+
+• Cualquier otra entrada es ignorada.
+
+Una vez que un comando ha sido ejecutado correctamente, el programa espera otro. Se
+detiene cuando el usuario ingresa EXIT.
