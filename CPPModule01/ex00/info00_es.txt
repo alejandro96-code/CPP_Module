@@ -1,0 +1,34 @@
+Capítulo III
+
+ Ejercicio 00: BraiiiiiiinnnzzzZ
+
+ Ejercicio : 00
+ BraiiiiiiinnnzzzZ
+ Directorio de entrega : ex00/
+ Archivos a entregar : Makefile, main.cpp, Zombie.{h, hpp}, Zombie.cpp,
+ newZombie.cpp, randomChump.cpp
+ Funciones prohibidas : Ninguna
+ 
+ Primero, implementa una clase Zombie. Tiene un atributo privado string llamado name.
+ Agrega una función miembro void announce( void ); a la clase Zombie. Los zombies
+
+ se anuncian de la siguiente manera:
+ <name>: BraiiiiiiinnnzzzZ...
+ No imprimas los corchetes angulares (< y >). Para un zombie llamado Foo, el mensaje
+ sería:
+ Foo: BraiiiiiiinnnzzzZ...
+
+ Luego, implementa las siguientes dos funciones:
+
+ • Zombie* newZombie( std::string name );
+
+ Esta función crea un zombie, le da un nombre, y lo devuelve para que puedas usarlo fuera
+ del ámbito de la función.
+ • void randomChump( std::string name );
+
+ Esta función crea un zombie, le da un nombre, y hace que se anuncie.
+ Ahora, ¿cuál es el punto real del ejercicio? Tienes que determinar en qué caso
+ es mejor asignar zombies en el stack o en el heap.
+ 
+ Los zombies deben ser destruidos cuando ya no los necesites. El destructor debe imprimir
+ un mensaje con el nombre del zombie para propósitos de depuración.
