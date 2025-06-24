@@ -1,8 +1,12 @@
 # Variables
-NAME = megaphone
+NAME = zombie
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = megaphone.cpp
+SRCS = 	Zombie.cpp \
+		main.cpp \
+		newZobie.cpp \
+       	randowmChump.cpp
+
 OBJS = $(SRCS:.cpp=.o)
 
 # Colores
@@ -13,9 +17,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando megaphone...$(RESET)"
+	@echo "$(YELLOW)Compilando zombie...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡Megaphone compilado!$(RESET)"
+	@echo "$(GREEN)zombie compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -26,9 +30,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando megaphone...$(RESET)"
+	@echo "$(YELLOW)Limpiando zombie...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Megaphone limpiado!$(RESET)"
+	@echo "$(GREEN)¡zombie limpiado!$(RESET)"
 
 re: fclean all
 
