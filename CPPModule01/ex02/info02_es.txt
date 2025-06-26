@@ -1,25 +1,31 @@
 Capítulo V
 
- Ejercicio 02: HOLA ESTE ES CEREBRO
+Ejercicio 02: HOLA ESTE ES CEREBRO
 
- Exercise : 02
- HI THIS IS BRAIN
- Turn-in directory : ex02/
- Files to turn in : Makefile, main.cpp
- Forbidden functions : None
- 
- Write a program that contains:
- • Astring variable initialized to "HI THIS IS BRAIN".
- • stringPTR: a pointer to the string.
- • stringREF: a reference to the string.
- Your program must print:
- • The memory address of the string variable.
- • The memory address held by stringPTR.
- • The memory address held by stringREF.
- And then:
- • The value of the string variable.
- • The value pointed to by stringPTR.
- • The value pointed to by stringREF.
- That’s all—no tricks. The goal of this exercise is to demystify references, which may
- seem completely new. Although there are some small differences, this is simply another
- syntax for something you already do: address manipulation.
+Ejercicio: 02
+HOLA ESTE ES CEREBRO
+Directorio de entrega: ex02/
+Archivos a entregar: Makefile, main.cpp
+Funciones prohibidas: Ninguna
+
+Escribe un programa que contenga:
+    • Una variable string inicializada a "HI THIS IS BRAIN".
+    • stringPTR: un puntero al string.
+    • stringREF: una referencia al string.
+
+Tu programa debe imprimir:
+    • La dirección de memoria de la variable string.
+    • La dirección de memoria que contiene stringPTR.
+    • La dirección de memoria que contiene stringREF.
+
+Y luego:
+
+    • El valor de la variable string.
+    • El valor al que apunta stringPTR.
+    • El valor al que apunta stringREF.
+
+Eso es todo, sin trucos.
+El objetivo de este ejercicio es desmitificar las referencias,
+que pueden parecer completamente nuevas.
+Aunque hay algunas pequeñas diferencias,
+esto es simplemente otra sintaxis para algo que ya haces: manipulación de direcciones.
