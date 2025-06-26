@@ -10,10 +10,13 @@ Capítulo VII
  
  Crea un programa que tome tres parámetros en el siguiente orden: un nombre de archivo y
  dos strings, s1 y s2.
+
  Debe abrir el archivo <filename> y copiar su contenido en un nuevo archivo
  <filename>.replace, reemplazando cada ocurrencia de s1 con s2.
+
  Usar funciones de manipulación de archivos de C está prohibido y será considerado trampa. Todas
  las funciones miembro de la clase std::string están permitidas, excepto replace. ¡Úsalas
  sabiamente!
+ 
  Por supuesto, maneja entradas inesperadas y errores. Debes crear y entregar tus
  propias pruebas para asegurar que tu programa funcione como se espera.
