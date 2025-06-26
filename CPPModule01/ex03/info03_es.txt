@@ -1,23 +1,24 @@
-Chapter VI
- Exercise 03: Unnecessary violence
+Capítulo VI
 
- Exercise : 03
- Unnecessary violence
- Turn-in directory : ex03/
- Files to turn in : Makefile, main.cpp, Weapon.{h, hpp}, Weapon.cpp, HumanA.{h,
- hpp}, HumanA.cpp, HumanB.{h, hpp}, HumanB.cpp
- Forbidden functions : None
- 
- Implement a Weapon class that has:
- • Aprivate attribute type, which is a string.
- • AgetType() member function that returns a constant reference to type.
- • AsetType() member function that sets type using the new value passed as a pa
-rameter.
- Now, create two classes: HumanA and HumanB. They both have a Weapon and
- a name. They also have a member function attack() that displays (without the angle
- brackets):
- <name> attacks with their <weapon type>
- HumanA and HumanB are almost identical except for these two small details:
- • While HumanA takes the Weapon in its constructor, HumanB does not.
- • HumanB may not always have a weapon, whereas HumanA will always be
- armed
+Ejercicio 03: Violencia innecesaria
+
+Ejercicio: 03
+Violencia innecesaria
+Directorio de entrega: ex03/
+Archivos a entregar: Makefile, main.cpp, Weapon.{h, hpp}, Weapon.cpp, HumanA.{h, hpp}, HumanA.cpp, HumanB.{h, hpp}, HumanB.cpp
+Funciones prohibidas: Ninguna
+
+Implementa una clase Weapon que tenga:
+    • Un atributo privado type, que es un string
+    • Una función miembro getType() que devuelve una referencia constante a type.
+    • Una función miembro setType() que establece type usando el nuevo valor pasado como parámetro.
+
+Ahora, crea dos clases: HumanA y HumanB.
+Ambas tienen un Weapon y un name.
+También tienen una función miembro attack() que muestra (sin los corchetes angulares):
+
+<name> attacks with their <weapon type>
+
+HumanA y HumanB son casi idénticas excepto por estos dos pequeños detalles:
+    • Mientras que HumanA toma el Weapon en su constructor, HumanB no.
+    • HumanB puede no tener siempre un arma, mientras que HumanA siempre estará armado.
