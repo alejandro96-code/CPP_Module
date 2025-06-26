@@ -12,9 +12,11 @@ Capítulo IV
  ¡Es hora de crear una horda de Zombies!
  Implementa la siguiente función en el archivo apropiado:
  Zombie* zombieHorde( int N, std::string name );
+
  Debe asignar N objetos Zombie en una sola asignación. Luego, debe inicializar los
  zombies, dándole a cada uno de ellos el nombre pasado como parámetro. La función devuelve un
  puntero al primer zombie.
+ 
  Implementa tus propias pruebas para asegurar que tu función zombieHorde() funcione como se
  espera. Intenta llamar announce() para cada uno de los zombies.
  No olvides usar delete para desasignar todos los zombies y verificar fugas de
