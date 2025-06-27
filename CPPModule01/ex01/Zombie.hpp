@@ -1,7 +1,8 @@
 #ifndef ZOMBIE_HPP
 #define ZOMBIE_HPP
 
-#include "includes.hpp"
+#include <iostream>
+#include <string>
 
 class Zombie
 {
