@@ -2,10 +2,10 @@
 NAME = zombie
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = 	Zombie.cpp \
-		main.cpp \
+SRCS = 	main.cpp \
+		zombie.cpp \
 		newZobie.cpp \
-       	randowmChump.cpp
+       	randomChump.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 
