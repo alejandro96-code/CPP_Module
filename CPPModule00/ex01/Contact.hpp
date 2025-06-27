@@ -1,7 +1,10 @@
 #ifndef CONTACT_HPP
 #define CONTACT_HPP
 
-#include "includes.hpp"
+#include <iostream>
+#include <iomanip>
+#include <string>
+#include <cctype>
 
 class Contact
 {
