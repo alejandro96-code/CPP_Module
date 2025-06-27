@@ -1,7 +1,9 @@
 #ifndef HUMANB_HPP
 #define HUMANB_HPP
 
-#include "includes.hpp"
+#include <iostream>
+#include <string>
+#include "Weapon.hpp"
 
 class HumanB
 {

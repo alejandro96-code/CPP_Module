@@ -1,7 +1,8 @@
 #ifndef WEAPON_HPP
 #define WEAPON_HPP
 
-#include "includes.hpp"
+#include <iostream>
+#include <string>
 
 class Weapon
 {

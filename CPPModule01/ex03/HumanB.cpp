@@ -1,4 +1,5 @@
-#include "includes.hpp"
+#include "HumanB.hpp"
+#include "Weapon.hpp"
 
 //Constructor con parámetro name sin weapon
 HumanB::HumanB(std::string name) : weapon(NULL)
