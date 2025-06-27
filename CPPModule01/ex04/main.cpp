@@ -1,4 +1,6 @@
-#include "includes.hpp"
+#include <iostream>
+#include <string>
+#include <fstream>
 
 // Declaraciones de funciones
 std::string readFile(const std::string& filename);
