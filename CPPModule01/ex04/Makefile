@@ -1,5 +1,5 @@
 # Variables
-NAME = main
+NAME = notreplace
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCS = 	main.cpp \
@@ -15,9 +15,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando main...$(RESET)"
+	@echo "$(YELLOW)Compilando notreplace...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)main compilado!$(RESET)"
+	@echo "$(GREEN)notreplace compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -28,9 +28,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando main...$(RESET)"
+	@echo "$(YELLOW)Limpiando notreplace...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡main limpiado!$(RESET)"
+	@echo "$(GREEN)¡notreplace limpiado!$(RESET)"
 
 re: fclean all
 

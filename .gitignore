@@ -1,3 +1,4 @@
+#objs
 *.o
 
 #CPPMODULE00
@@ -6,21 +7,15 @@ phonebook
 
 #CPPMODULE01
 zombie
-main
+directions
 humanWeapon
+notreplace
 harl
-
 
 #CPPMODULE02
 
-
-
 #CPPMODULE03
 
-
-
 #CPPMODULE04
-
-
 
 #CPPMODULE05

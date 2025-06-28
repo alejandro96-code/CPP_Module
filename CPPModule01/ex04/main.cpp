@@ -10,7 +10,7 @@ bool writeFile(const std::string& filename, const std::string& content);
 int main(int argc, char **argv)
 {
 	if(argc != 4) {
-        std::cout << "Uso: ./programa <archivo> <buscar> <reemplazar>" << std::endl;
+        std::cout << "Uso: ./notreplace <filename> <s1> <s2>" << std::endl;
         return 1;
     }
 
