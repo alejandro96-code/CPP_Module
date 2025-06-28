@@ -130,5 +130,5 @@ void PhoneBook::exitProgram()
         i++;
     }
     currentIndex = 0;
-    std::cout << "Good bye"<< std::endl;
+    std::cout << "Good bye" << std::endl;
 }
