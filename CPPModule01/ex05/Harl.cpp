@@ -22,6 +22,19 @@ void Harl::complain(std::string level)
         }
         cont++;
     }
-    std::cout << "Nivel desconocido: " << level << std::endl;
+    std::cout << "HARL no conoce ese nivel de seguridad: " << level << std::endl;
+}
+
+void Harl::debug(void) {
+    std::cout << "Mensaje debug..." << std::endl;
+}
+void Harl::info(void) {
+    std::cout << "Mensaje info..." << std::endl;
+}
+void Harl::warning(void) {
+    std::cout << "Mensaje warning..." << std::endl;
+}
+void Harl::error(void) {
+    std::cout << "Mensaje error..." << std::endl;
 }
 
