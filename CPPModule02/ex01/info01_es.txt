@@ -1,0 +1,69 @@
+Ejercicio 01: Hacia una clase de números de punto fijo más útil
+
+Ejercicio 01
+Hacia una clase de números de punto fijo más útil
+Directorio de entrega : ex01/
+Archivos a entregar : Makefile, main.cpp, Fixed.{h, hpp}, Fixed.cpp
+Funciones permitidas : roundf (de <cmath>)
+
+El ejercicio anterior fue un buen comienzo, pero nuestra clase es bastante inútil. Solo puede
+representar el valor 0.0.
+Añade los siguientes constructores públicos y funciones miembro públicas a tu clase:
+• Un constructor que toma un entero constante como parámetro.
+Lo convierte al valor de punto fijo correspondiente. El valor de bits fraccionarios
+debe inicializarse en 8, como en el ejercicio 00.
+• Un constructor que toma un número de punto flotante constante como parámetro.
+Lo convierte al valor de punto fijo correspondiente. El valor de bits fraccionarios
+debe inicializarse en 8, como en el ejercicio 00.
+• Una función miembro float toFloat( void ) const;
+que convierte el valor de punto fijo a un valor de punto flotante.
+• Una función miembro int toInt( void ) const;
+que convierte el valor de punto fijo a un valor entero.
+Y añade la siguiente función a los archivos de la clase Fixed:
+• Una sobrecarga del operador de inserción («) que inserta una representación de punto flotante
+del número de punto fijo en el objeto de flujo de salida pasado como parámetro.
+
+
+Ejecutar este código:
+
+#include <iostream>
+int main( void ) {
+Fixed a;
+Fixed const b( 10 );
+Fixed const c( 42.42f );
+Fixed const d( b );
+a = Fixed( 1234.4321f );
+std::cout << "a is " << a << std::endl;
+std::cout << "b is " << b << std::endl;
+std::cout << "c is " << c << std::endl;
+std::cout << "d is " << d << std::endl;
+std::cout << "a is " << a.toInt() << " as integer" << std::endl;
+std::cout << "b is " << b.toInt() << " as integer" << std::endl;
+std::cout << "c is " << c.toInt() << " as integer" << std::endl;
+std::cout << "d is " << d.toInt() << " as integer" << std::endl;
+return 0;
+}
+
+Debería mostrar algo similar a:
+
+$> ./a.out
+Default constructor called
+Int constructor called
+Float constructor called
+Copy constructor called
+Copy assignment operator called
+Float constructor called
+Copy assignment operator called
+Destructor called
+a is 1234.43
+b is 10
+c is 42.4219
+d is 10
+a is 1234 as integer
+b is 10 as integer
+c is 42 as integer
+d is 10 as integer
+Destructor called
+Destructor called
+Destructor called
+Destructor called

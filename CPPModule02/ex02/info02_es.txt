@@ -1,0 +1,52 @@
+Capítulo VI
+Ejercicio 02: Ahora sí que hablamos en serio
+
+Ejercicio 02
+Ahora sí que hablamos en serio
+Directorio de entrega : ex02/
+Archivos a entregar : Makefile, main.cpp, Fixed.{h, hpp}, Fixed.cpp
+
+Funciones permitidas : roundf (de <cmath>)
+
+Añade funciones miembro públicas a tu clase para sobrecargar los siguientes operadores:
+• Los 6 operadores de comparación: >, <, >=, <=, ==, y !=.
+• Los 4 operadores aritméticos: +, -, *, y /.
+• Los 4 operadores de incremento/decremento (pre-incremento y post-incremento, pre-decremento y
+post-decremento), que aumentarán o disminuirán el valor de punto fijo por
+el ϵ más pequeño representable, tal que 1 + ϵ > 1.
+Añade estas cuatro funciones miembro públicas sobrecargadas a tu clase:
+• Una función miembro estática min que toma dos referencias a números de punto fijo como
+parámetros, y devuelve una referencia al más pequeño.
+• Una función miembro estática min que toma dos referencias a números de punto fijo constantes como
+parámetros, y devuelve una referencia al más pequeño.
+• Una función miembro estática max que toma dos referencias a números de punto fijo como
+parámetros, y devuelve una referencia al más grande.
+• Una función miembro estática max que toma dos referencias a números de punto fijo constantes como
+parámetros, y devuelve una referencia al más grande.
+
+Depende de ti probar cada característica de tu clase. Sin embargo, ejecutar el código a continuación:
+
+#include <iostream>
+int main( void ) {
+Fixed a;
+Fixed const b( Fixed( 5.05f ) * Fixed( 2 ) );
+std::cout << a << std::endl;
+std::cout << ++a << std::endl;
+std::cout << a << std::endl;
+std::cout << a++ << std::endl;
+std::cout << a << std::endl;
+std::cout << b << std::endl;
+std::cout << Fixed::max( a, b ) << std::endl;
+return 0;
+}
+
+Debería mostrar algo como esto (para mayor legibilidad, los mensajes de constructor/destructor son removidos en el ejemplo a continuación):
+
+$> ./a.out
+0
+0.00390625
+0.00390625
+0.00390625
+0.0078125
+10.1016
+10.1016
