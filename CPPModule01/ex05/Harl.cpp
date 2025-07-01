@@ -22,19 +22,25 @@ void Harl::complain(std::string level)
         }
         cont++;
     }
-    std::cout << "HARL no conoce ese nivel de seguridad: " << level << std::endl;
 }
 
 void Harl::debug(void) {
-    std::cout << "Mensaje debug..." << std::endl;
+    std::cout << "[ DEBUG ]" << std::endl;
+    std::cout << "¡Me encanta tener tocino extra en mi hamburguesa especial 7XL-doble-queso-triple-pepinillo con ketchup especial! ¡Realmente me encanta!" << std::endl;
 }
+
 void Harl::info(void) {
-    std::cout << "Mensaje info..." << std::endl;
+    std::cout << "[ INFO ]" << std::endl;
+    std::cout << "No puedo creer que agregar tocino extra cueste más dinero. ¡No pusiste suficiente tocino en mi hamburguesa! ¡Si lo hubieras hecho, no estaría pidiendo más!" << std::endl;
 }
+
 void Harl::warning(void) {
-    std::cout << "Mensaje warning..." << std::endl;
+    std::cout << "[ WARNING ]" << std::endl;
+    std::cout << "Creo que merezco tener un poco de tocino extra gratis. He estado viniendo durante años, mientras que tú empezaste a trabajar aquí el mes pasado." << std::endl;
 }
+
 void Harl::error(void) {
-    std::cout << "Mensaje error..." << std::endl;
+    std::cout << "[ ERROR ]" << std::endl;
+    std::cout << "¡Esto es inaceptable! Quiero hablar con el gerente ahora." << std::endl;
 }
 

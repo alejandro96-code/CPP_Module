@@ -1,0 +1,36 @@
+Capítulo IX
+
+Ejercicio 06: Filtro de Harl
+
+Ejercicio : 06
+
+Filtro de Harl
+Directorio de entrega : ex06/
+Archivos a entregar : Makefile, main.cpp, Harl.{h, hpp}, Harl.cpp
+
+Funciones prohibidas : Ninguna
+
+A veces no quieres prestar atención a todo lo que dice Harl. Implementa un
+sistema para filtrar lo que dice Harl dependiendo de los niveles de log que quieras escuchar.
+Crea un programa que tome como parámetro uno de los cuatro niveles. Mostrará todos
+los mensajes desde este nivel y superiores. Por ejemplo:
+$> ./harlFilter "WARNING"
+
+[ WARNING ]
+
+Creo que merezco tener un poco de tocino extra gratis.
+He estado viniendo durante años, mientras que tú empezaste a trabajar aquí el mes pasado.
+
+[ ERROR ]
+
+¡Esto es inaceptable! Quiero hablar con el gerente ahora.
+
+$> ./harlFilter "No estoy seguro de lo cansado que estoy hoy..."
+
+[ Probablemente quejándose de problemas insignificantes ]
+Aunque hay varias formas de lidiar con Harl, una de las más efectivas es
+
+APAGARLO (SWITCH).
+
+Dale el nombre harlFilter a tu ejecutable.
+Debes usar, y tal vez descubrir, la declaración switch en este ejercicio.
