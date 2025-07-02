@@ -1,4 +1,4 @@
-#include "fixed.hpp"
+#include "Fixed.hpp"
 #include <cmath>
 
 Fixed::Fixed()
