@@ -2,7 +2,6 @@
 #define FIXED_HPP
 
 #include <iostream>
-#include <string>
 
 class Fixed
 {
@@ -17,21 +16,22 @@ class Fixed
         Fixed();
 
         //contructor con parametros
-        Fixed(const Fixed& other);
+        Fixed(const Fixed& value);
         Fixed(const int value);
         Fixed(const float value);
 
         //operador de asignación de copia
-        Fixed& operator=(const Fixed& other);
+        Fixed& operator=(const Fixed& value);
 
         //operadores básicos para BSP:
-        bool operator==(const Fixed& other) const;
-        bool operator!=(const Fixed& other) const;
+        bool operator==(const Fixed& value) const;
+        bool operator!=(const Fixed& value) const;
+        bool operator<(const Fixed& value) const;
 
         //operadores aritméticos básicos
-        Fixed operator+(const Fixed& other) const;
-        Fixed operator-(const Fixed& other) const;
-        Fixed operator*(const Fixed& other) const;
+        Fixed operator+(const Fixed& value) const;
+        Fixed operator-(const Fixed& value) const;
+        Fixed operator*(const Fixed& value) const;
 
         ~Fixed();
 

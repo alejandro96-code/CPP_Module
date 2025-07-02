@@ -1,9 +1,11 @@
 # Variables
-NAME = fixed
+NAME = bsp
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCS = 	main.cpp \
-		fixed.cpp \
+		Fixed.cpp \
+		Point.cpp \
+		bsp.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 
