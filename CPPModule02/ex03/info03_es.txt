@@ -1,0 +1,33 @@
+Ejercicio 03: BSP (Binary Space Partitioning)
+
+Ahora que tienes una clase Fixed funcional, sería bueno usarla.
+Implementa una función que indique si un punto está dentro de un triángulo o no.
+Muy útil, ¿verdad?
+
+BSP significa Binary Space Partitioning (Particionado Binario del Espacio). De nada. :)
+
+Comencemos creando la clase Point en Forma Canónica Ortodoxa que representa un punto 2D:
+
+• Miembros privados:
+
+    • Un atributo Fixed const x.
+    • Un atributo Fixed const y.
+    • Cualquier otra cosa útil.
+
+• Miembros públicos:
+
+    • Un constructor por defecto que inicializa x e y a 0.
+    • Un constructor que toma dos números de punto flotante constantes como parámetros e inicializa x e y con esos parámetros.
+    • Un constructor de copia.
+    • Una sobrecarga del operador de asignación por copia.
+    • Un destructor.
+    • Cualquier otra cosa útil.
+
+Para concluir, implementa la siguiente función en el archivo apropiado:
+
+• a, b, c: Los vértices de nuestro querido triángulo.
+• point: El punto a verificar.
+• Retorna: True si el punto está dentro del triángulo.
+False en caso contrario.
+
+Por lo tanto, si el punto es un vértice o está en un borde, devolverá False. Implementa y entrega tus propias pruebas para asegurar que tu clase se comporta como se espera.
