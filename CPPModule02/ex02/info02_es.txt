@@ -10,17 +10,23 @@ Funciones permitidas : roundf (de <cmath>)
 
 Añade funciones miembro públicas a tu clase para sobrecargar los siguientes operadores:
 • Los 6 operadores de comparación: >, <, >=, <=, ==, y !=.
+
 • Los 4 operadores aritméticos: +, -, *, y /.
+
 • Los 4 operadores de incremento/decremento (pre-incremento y post-incremento, pre-decremento y
 post-decremento), que aumentarán o disminuirán el valor de punto fijo por
 el ϵ más pequeño representable, tal que 1 + ϵ > 1.
+
 Añade estas cuatro funciones miembro públicas sobrecargadas a tu clase:
 • Una función miembro estática min que toma dos referencias a números de punto fijo como
 parámetros, y devuelve una referencia al más pequeño.
+
 • Una función miembro estática min que toma dos referencias a números de punto fijo constantes como
 parámetros, y devuelve una referencia al más pequeño.
+
 • Una función miembro estática max que toma dos referencias a números de punto fijo como
 parámetros, y devuelve una referencia al más grande.
+
 • Una función miembro estática max que toma dos referencias a números de punto fijo constantes como
 parámetros, y devuelve una referencia al más grande.
 
