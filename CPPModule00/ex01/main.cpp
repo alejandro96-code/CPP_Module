@@ -20,17 +20,17 @@ int main (int argc, char **argv)
                 std::cout << "Do you want ADD, SEARCH OR EXIT?" << std::endl;
                 std::getline(std::cin, command);
 
-                if(command == "ADD" || command == "add")
+                if(command == "ADD")
                     phonebook.addContact();
-                else if(command == "SEARCH" || command == "search")
+                else if(command == "SEARCH")
                     phonebook.searchContacts();
-                else if(command == "EXIT" || command == "exit")
+                else if(command == "EXIT")
                 {
                     phonebook.exitProgram();
                     loop = false;
                 }
                 else
-                    std::cout << "Command not found" << std::endl;
+                    std::cout << "only Enter ADD, SEARCH or EXIT" << std::endl;
             }
         return 0;
     }   
