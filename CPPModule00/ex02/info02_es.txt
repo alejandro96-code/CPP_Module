@@ -1,0 +1,36 @@
+Capítulo V
+Ejercicio 02: El Trabajo de Tus Sueños
+
+Directorio de entrega: ex02/
+Archivos a entregar: Makefile, Account.cpp, Account.hpp, tests.cpp
+Funciones prohibidas: Ninguna
+
+Hoy es tu primer día en GlobalBanksters United.
+Después de pasar exitosamente las pruebas de reclutamiento
+(gracias a algunos trucos de Microsoft Office que un amigo te mostró),
+te uniste al equipo de desarrollo.
+También sabes que el reclutador se quedó impresionado por lo rápido que instalaste Adobe Reader
+Ese pequeño extra marcó toda la diferencia y te ayudó a vencer a todos tus oponentes
+(es decir, los otros candidatos): ¡lo lograste!
+
+De todos modos, tu gerente acaba de darte algo de trabajo.
+Tu primera tarea es recrear un archivo perdido.
+Algo salió mal y un archivo fuente fue eliminado por error.
+Desafortunadamente, tus colegas no saben qué es Git y usan llaves USB para compartir código.
+En este punto, tendría sentido irse de este lugar ahora mismo.
+Sin embargo, decides quedarte. ¡Desafío aceptado!
+
+Tus compañeros desarrolladores te dan un montón de archivos.
+Compilar tests.cpp revela que el archivo faltante es Account.cpp.
+Qué suerte, el archivo de cabecera Account.hpp fue guardado.
+También hay un archivo de log.
+Tal vez podrías usarlo para entender cómo fue implementada la clase Account.
+
+Empiezas a recrear el archivo Account.cpp.
+En solo unos minutos, codificas algunas líneas de C++ puro increíble.
+Después de un par de compilaciones fallidas, tu programa pasa las pruebas.
+Su salida coincide perfectamente con la guardada en el archivo de log
+(excepto por los timestamps que obviamente diferirán ya que las pruebas guardadas
+en el archivo de log fueron ejecutadas antes de que fueras contratado).
+
+¡Maldición, eres impresionante!
