@@ -33,4 +33,6 @@ Por ejemplo, la función attack() puede mostrar algo como:
 Los constructores y destructor también deben mostrar un mensaje,
 para que tus peer-evaluators puedan ver fácilmente que han sido llamados.
 
+ClapTrap <name> attacks <target>, causing <damage> points of damage!
+
 Implementa y entrega tus propias pruebas para asegurar que tu código funciona como se espera.
