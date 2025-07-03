@@ -1,0 +1,36 @@
+Capítulo III
+Ejercicio 00: ¡Aaaay... ABIERTO!
+
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, main.cpp, ClapTrap.{h, hpp}, ClapTrap.cpp
+Funciones prohibidas: Ninguna
+
+¡Primero, tienes que implementar una clase! ¡Qué original! Se llamará ClapTrap y tendrá los siguientes atributos privados inicializados a los valores especificados entre paréntesis:
+
+• Name - que se pasa como parámetro al constructor
+• Hit points (10) - representan la salud del ClapTrap
+• Energy points (10)
+• Attack damage (0)
+
+Añade las siguientes funciones miembro públicas para que el ClapTrap se comporte más realistamente:
+
+• void attack(const std::string& target);
+• void takeDamage(unsigned int amount);
+• void beRepaired(unsigned int amount);
+
+Cuando ClapTrap ataca, causa que su objetivo pierda <attack damage> puntos de vida
+ Cuando ClapTrap se repara a sí mismo, recupera <amount> puntos de vida.
+ Atacar y reparar cuestan 1 punto de energía cada uno.
+ Por supuesto, ClapTrap no puede hacer nada si no le quedan puntos de vida o puntos de energía.
+
+Sin embargo, como estos ejercicios sirven como introducción,
+las instancias de ClapTrap no deben interactuar directamente entre sí,
+y los parámetros no se referirán a otra instancia de ClapTrap.
+
+En todas estas funciones miembro, necesitas imprimir un mensaje para describir qué sucede.
+Por ejemplo, la función attack() puede mostrar algo como:
+
+Los constructores y destructor también deben mostrar un mensaje,
+para que tus peer-evaluators puedan ver fácilmente que han sido llamados.
+
+Implementa y entrega tus propias pruebas para asegurar que tu código funciona como se espera.

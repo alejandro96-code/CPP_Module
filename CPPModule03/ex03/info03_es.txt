@@ -1,0 +1,36 @@
+**Ejercicio 03: ¡Ahora se pone raro!**
+
+**Directorio de entrega:** ex03/  
+**Archivos a entregar:** Archivos de ejercicios anteriores + DiamondTrap.{h, hpp}, DiamondTrap.cpp  
+**Funciones prohibidas:** Ninguna
+
+En este ejercicio, crearás un monstruo: un ClapTrap que es mitad FragTrap, mitad ScavTrap. Se llamará DiamondTrap, y heredará de AMBOS FragTrap Y ScavTrap. ¡Esto es muy arriesgado!
+
+La clase DiamondTrap tendrá un atributo privado llamado name. Este atributo debe tener exactamente el mismo nombre de variable que en la clase base ClapTrap (sin referirse al nombre del robot).
+
+Para ser más claro, aquí hay dos ejemplos:
+- Si la variable de ClapTrap es `name`, dale a la variable de DiamondTrap el nombre `name`.
+- Si la variable de ClapTrap es `_name`, dale a la variable de DiamondTrap el nombre `_name`.
+
+Sus atributos y funciones miembro serán heredados de sus clases padre:
+
+• **Name** - que se pasa como parámetro a un constructor
+• **ClapTrap::name** - (parámetro del constructor + sufijo "_clap_name")
+• **Hit points** (FragTrap)
+• **Energy points** (ScavTrap)  
+• **Attack damage** (FragTrap)
+• **attack()** (ScavTrap)
+
+Además de las funciones especiales de ambas clases padre,
+DiamondTrap tendrá su propia habilidad especial:
+
+void whoAmI();
+
+Esta función miembro mostrará tanto su nombre como su nombre de ClapTrap.
+
+Por supuesto, la instancia ClapTrap de DiamondTrap será creada una vez, y solo una vez.
+Sí, hay un truco.
+
+De nuevo, añade más pruebas a tu programa.
+
+¿Conoces las flags del compilador `-Wshadow` y `-Wno-shadow`?

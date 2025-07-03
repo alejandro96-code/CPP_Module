@@ -1,0 +1,27 @@
+## **Traducción ex02:**
+
+**Capítulo V**  
+**Ejercicio 02: Trabajo repetitivo**
+
+**Directorio de entrega:** ex02/  
+**Archivos a entregar:** Archivos de ejercicios anteriores + FragTrap.{h, hpp}, FragTrap.cpp  
+**Funciones prohibidas:** Ninguna
+
+Hacer ClapTraps probablemente está empezando a ponerte nervioso.
+
+Ahora, implementa una clase FragTrap que herede de ClapTrap. Es muy similar a ScavTrap. Sin embargo, sus mensajes de construcción y destrucción deben ser diferentes. El encadenamiento adecuado de construcción/destrucción debe mostrarse en tus pruebas. Cuando se crea un FragTrap, el programa comienza construyendo un ClapTrap. La destrucción ocurre en orden inverso.
+
+Lo mismo ocurre con los atributos, pero con valores diferentes esta vez:
+
+• **Name** - que se pasa como parámetro al constructor
+• **Hit points (100)** - representan la salud del ClapTrap  
+• **Energy points (100)**
+• **Attack damage (30)**
+
+FragTrap también tiene una habilidad especial:
+```cpp
+void highFivesGuys(void);
+```
+Esta función miembro muestra una solicitud positiva de chocar los cinco en la salida estándar.
+
+De nuevo, añade más pruebas a tu programa.

@@ -1,0 +1,30 @@
+Traducción ex01:
+Capítulo IV
+Ejercicio 01: ¡Serena, mi amor!
+
+Directorio de entrega: ex01/
+Archivos a entregar: Archivos del ejercicio anterior + ScavTrap.{h, hpp}, ScavTrap.cpp
+Funciones prohibidas: Ninguna
+
+Como nunca puedes tener suficientes ClapTraps, ahora crearás un robot derivado.
+Se llamará ScavTrap y heredará los constructores y destructor de ClapTrap.
+Sin embargo, sus constructores, destructor y attack() imprimirán mensajes diferentes.
+Después de todo, los ClapTraps son conscientes de su individualidad.
+
+Nota que el encadenamiento adecuado de construcción/destrucción debe mostrarse en tus pruebas.
+Cuando se crea un ScavTrap, el programa comienza construyendo un ClapTrap.
+La destrucción ocurre en orden inverso. ¿Por qué?
+
+ScavTrap usará los atributos de ClapTrap (actualiza ClapTrap en consecuencia)
+y debe inicializarlos a:
+
+• Name - que se pasa como parámetro al constructor
+• Hit points (100) - representan la salud del ClapTrap
+• Energy points (50) • Attack damage (20)
+
+ScavTrap también tendrá su propia habilidad especial:
+
+Esta función miembro mostrará un mensaje indicando que
+ScavTrap está ahora en modo guardián de puerta.
+
+No olvides añadir más pruebas a tu programa.
