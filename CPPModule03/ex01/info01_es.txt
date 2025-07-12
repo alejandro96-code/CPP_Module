@@ -20,11 +20,12 @@ y debe inicializarlos a:
 
 • Name - que se pasa como parámetro al constructor
 • Hit points (100) - representan la salud del ClapTrap
-• Energy points (50) • Attack damage (20)
+• Energy points (50)
+• Attack damage (20)
 
 ScavTrap también tendrá su propia habilidad especial:
-
-Esta función miembro mostrará un mensaje indicando que
-ScavTrap está ahora en modo guardián de puerta.
+    • void guardGate();
+    
+Esta función miembro mostrará un mensaje indicando que ScavTrap está ahora en modo guardián de puerta.
 
 No olvides añadir más pruebas a tu programa.
