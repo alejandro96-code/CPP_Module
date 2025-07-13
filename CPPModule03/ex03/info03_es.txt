@@ -4,9 +4,12 @@
 **Archivos a entregar:** Archivos de ejercicios anteriores + DiamondTrap.{h, hpp}, DiamondTrap.cpp  
 **Funciones prohibidas:** Ninguna
 
-En este ejercicio, crearás un monstruo: un ClapTrap que es mitad FragTrap, mitad ScavTrap. Se llamará DiamondTrap, y heredará de AMBOS FragTrap Y ScavTrap. ¡Esto es muy arriesgado!
+En este ejercicio, crearás un monstruo: un ClapTrap que es mitad FragTrap, mitad ScavTrap.
+Se llamará DiamondTrap, y heredará de AMBOS FragTrap Y ScavTrap. ¡Esto es muy arriesgado!
 
-La clase DiamondTrap tendrá un atributo privado llamado name. Este atributo debe tener exactamente el mismo nombre de variable que en la clase base ClapTrap (sin referirse al nombre del robot).
+La clase DiamondTrap tendrá un atributo privado llamado name.
+Este atributo debe tener exactamente el mismo nombre de variable que en la clase base ClapTrap
+(sin referirse al nombre del robot).
 
 Para ser más claro, aquí hay dos ejemplos:
 - Si la variable de ClapTrap es `name`, dale a la variable de DiamondTrap el nombre `name`.
@@ -14,12 +17,12 @@ Para ser más claro, aquí hay dos ejemplos:
 
 Sus atributos y funciones miembro serán heredados de sus clases padre:
 
-• **Name** - que se pasa como parámetro a un constructor
-• **ClapTrap::name** - (parámetro del constructor + sufijo "_clap_name")
-• **Hit points** (FragTrap)
-• **Energy points** (ScavTrap)  
-• **Attack damage** (FragTrap)
-• **attack()** (ScavTrap)
+• Name - que se pasa como parámetro a un constructor
+• ClapTrap::name - (parámetro del constructor + sufijo "_clap_name")
+• Hit points (FragTrap)
+• Energy points (ScavTrap)  
+• Attack damage (FragTrap)
+• attack() (ScavTrap)
 
 Además de las funciones especiales de ambas clases padre,
 DiamondTrap tendrá su propia habilidad especial:

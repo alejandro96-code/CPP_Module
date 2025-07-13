@@ -1,51 +1,49 @@
 #include "ClapTrap.hpp"
 #include "ScavTrap.hpp"
 #include "FragTrap.hpp"
+#include "DiamondTrap.hpp"
 
 int main(void)
-{
-    std::cout << "\n--- Creación de ScavTraps ---" << std::endl;
-    ScavTrap scav1; // Constructor por defecto
-    ScavTrap scav2("Guardian"); //contructor con parametros
-    FragTrap frag1;
-    FragTrap frag2("Ejecutor");
+{   
+    std::cout << "\n--- Creación de DiamondTrap ---" << std::endl;
+    DiamondTrap diamond1;
+    DiamondTrap diamond2("Hybrid");
 
-    std::cout << "\n--- Constructor de copia de ScavTrap ---" << std::endl;
-    ScavTrap scav3(scav1);
-    FragTrap frag3(frag1);
+    std::cout << "\n--- Constructor de copia ---" << std::endl;
+    DiamondTrap diamond3(diamond1);
+    DiamondTrap diamond4(diamond2);
     
-    std::cout << "\n--- Ataque de ScavTrap ---" << std::endl;
-    scav1.attack("Enemigo");
-    frag1.attack("Enemigo");
+    // std::cout << "\n--- Prueba de atributos combinados ---" << std::endl;
+    // std::cout << "DiamondTrap debería tener:" << std::endl;
+    // std::cout << "- HP: 100 (FragTrap)" << std::endl;
+    // std::cout << "- Energy: 50 (ScavTrap)" << std::endl;
+    // std::cout << "- Attack: 30 (FragTrap)" << std::endl;
+    // std::cout << "- attack(): de ScavTrap" << std::endl;
     
-    std::cout << "\n--- Métodos heredados de ClapTrap ---" << std::endl;
-    scav2.takeDamage(30);
-    scav2.beRepaired(15);
-    frag2.takeDamage(40);
-    frag2.beRepaired(10);
+    std::cout << "\n--- Estadísticas iniciales ---" << std::endl;
+    diamond1.showStats();
+    std::cout << std::endl;
+    diamond2.showStats();
     
-    std::cout << "\n--- Habilidad especial de ScavTrap ---" << std::endl;
-    scav1.guardGate();
-    scav2.guardGate();
-    frag1.highFivesGuys();
-    frag2.highFivesGuys();
+    std::cout << "\n--- Ataque de DiamondTrap (debe usar ScavTrap::attack) ---" << std::endl;
+    diamond2.attack("Enemigo");
     
-    // Test comparison of ScavTrap vs ClapTrap stats
-    std::cout << "\n--- Comparación de estadísticas ---" << std::endl;
+    std::cout << "\n--- Métodos heredados ---" << std::endl;
+    diamond2.takeDamage(50);
+    diamond2.beRepaired(20);
     
-    ClapTrap robot1("robot1");
-    ScavTrap robot2("robot2");
-    FragTrap robot3("robot3");
+    std::cout << "\n--- Estadísticas después de daño/reparación ---" << std::endl;
+    diamond2.showStats();
     
-    robot1.attack("Enemigo");
-    robot2.attack("Enemigo");
-    robot3.attack("Enemigo");
-
-    // std::cout << "\n--- Operador de asignación de FragTrap (no se usa) ---" << std::endl;
-    // frag2 = frag1;
-    // frag2.highFivesGuys();
+    std::cout << "\n--- Habilidades especiales heredadas ---" << std::endl;
+    diamond1.guardGate();
+    diamond2.highFivesGuys();
     
-    std::cout << "\n--- Destructores (observe el orden inverso) ---" << std::endl;
+    std::cout << "\n--- Habilidad especial propia ---" << std::endl;
+    diamond1.whoAmI();
+    diamond2.whoAmI();
+    
+    std::cout << "\n--- Destructores ---" << std::endl;
     
     return 0;
 }
