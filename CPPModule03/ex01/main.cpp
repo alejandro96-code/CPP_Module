@@ -27,10 +27,7 @@ int main(void)
     ClapTrap robot1("robot1");
     ScavTrap robot2("robot2");
     
-    std::cout << "\nClapTrap ataca:" << std::endl;
     robot1.attack("Enemigo");
-    
-    std::cout << "\nScavTrap ataca:" << std::endl;
     robot2.attack("Enemigo");
 
     // std::cout << "\n--- Operador de asignación de ScavTrap (no se usa) ---" << std::endl;

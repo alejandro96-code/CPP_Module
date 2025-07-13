@@ -96,8 +96,7 @@ void ClapTrap::beRepaired(unsigned int amount)
         this->hitPoints = hitPoints+amount;
         std::cout   << "ClapTrap " << this->name 
                     << " repairs itself for " << amount 
-                    << " hit points! Now has " << this->hitPoints
-                    << " hit points!" << std::endl;
+                    << " hit points! "<< std::endl;
     }
     else
     {
