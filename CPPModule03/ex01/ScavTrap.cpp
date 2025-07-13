@@ -3,7 +3,6 @@
 // Constructor por defecto
 ScavTrap::ScavTrap() : ClapTrap()
 {
-    this->name = "Default";
     this->hitPoints = 100;
     this->energyPoints = 50;
     this->attackDamage = 20;
@@ -14,7 +13,6 @@ ScavTrap::ScavTrap() : ClapTrap()
 // Constructor con parámetro
 ScavTrap::ScavTrap(const std::string& name) : ClapTrap(name)
 {
-    this->name = name;
     this->hitPoints = 100;
     this->energyPoints = 50;
     this->attackDamage = 20;
