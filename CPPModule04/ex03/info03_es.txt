@@ -1,0 +1,122 @@
+Ejercicio 03: Interfaz y repaso
+Ejercicio : 03
+Interfaz y repaso
+Directorio de entrega : ex03/
+Archivos a entregar : Makefile, main.cpp, *.cpp, *.{h, hpp}
+Funciones prohibidas : Ninguna
+
+Las interfaces no existen en C++98 (ni siquiera en C++20). Sin embargo, las clases abstractas puras
+se llaman comúnmente interfaces. Por lo tanto, en este último ejercicio, intentemos implementar interfaces para asegurar que entiendes este módulo.
+
+Completa la definición de la siguiente clase AMateria e implementa las funciones
+miembro necesarias.
+
+    class AMateria
+    {
+    protected:
+    [...]
+    public:
+    AMateria(std::string const & type);
+    [...]
+    std::string const & getType() const; //Devuelve el tipo de materia
+    virtual AMateria* clone() const = 0;
+    virtual void use(ICharacter& target);
+    };
+
+Implementa las clases concretas para Materias: Ice y Cure. Usa sus nombres en minúsculas ("ice" para Ice, "cure" para Cure) para establecer sus tipos. Por supuesto, su función miembro
+clone() devolverá una nueva instancia del mismo tipo (es decir, si clonas una Materia Ice,
+obtendrás una nueva Materia Ice).
+
+La función miembro use(ICharacter&) mostrará:
+• Ice: "* shoots an ice bolt at <nombre> *"
+• Cure: "* heals <nombre>'s wounds *"
+<nombre> es el nombre del Character pasado como parámetro. No imprimas los corchetes
+angulares (< y >).
+
+Al asignar una Materia a otra, copiar el tipo no tiene sentido.
+
+Escribe la clase concreta Character que implementará la siguiente interfaz:
+
+    class ICharacter
+    {
+    public:
+    virtual ~ICharacter() {}
+    virtual std::string const & getName() const = 0;
+    virtual void equip(AMateria* m) = 0;
+    virtual void unequip(int idx) = 0;
+    virtual void use(int idx, ICharacter& target) = 0;
+    };
+
+El Character posee un inventario de 4 slots, lo que significa como máximo 4 Materias.
+El inventario está vacío al construirse. Equipan las Materias en el primer slot vacío
+que encuentran, en el siguiente orden: del slot 0 al slot 3. Si intentan añadir una Materia a
+un inventario lleno, o usar/desequipar una Materia no existente, no debe pasar nada (pero los errores
+están prohibidos). ¡La función miembro unequip() NO debe eliminar la Materia!
+
+Maneja las Materias que tu personaje deja en el suelo como quieras.
+Guarda las direcciones antes de llamar unequip(), o cualquier otra cosa, pero
+no olvides que debes evitar fugas de memoria.
+
+La función miembro use(int, ICharacter&) tendrá que usar la Materia en el
+slot[idx], y pasar el parámetro target a la función AMateria::use.
+
+El inventario de tu personaje podrá soportar cualquier tipo de AMateria.
+
+Tu Character debe tener un constructor que tome su nombre como parámetro. Cualquier copia
+(usando constructor de copia u operador de asignación de copia) de un Character debe ser profunda.
+Durante la copia, las Materias de un Character deben ser eliminadas antes de que las nuevas sean añadidas
+a su inventario. Por supuesto, las Materias deben ser eliminadas cuando un Character es destruido.
+
+Escribe la clase concreta MateriaSource que implementará la siguiente interfaz:
+
+    class IMateriaSource
+    {
+    public:
+    virtual ~IMateriaSource() {}
+    virtual void learnMateria(AMateria*) = 0;
+    virtual AMateria* createMateria(std::string const & type) = 0;
+    };
+
+• learnMateria(AMateria*)
+Copia la Materia pasada como parámetro y la almacena en memoria para que pueda ser clonada
+después. Como el Character, el MateriaSource puede conocer como máximo 4 Materias. No
+necesariamente son únicas.
+
+• createMateria(std::string const &)
+Devuelve una nueva Materia. Esta última es una copia de la Materia previamente aprendida por
+el MateriaSource cuyo tipo es igual al pasado como parámetro. Devuelve 0 si
+el tipo es desconocido.
+
+En resumen, tu MateriaSource debe poder aprender "plantillas" de Materias para
+crearlas cuando sea necesario. Entonces, podrás generar una nueva Materia usando solo
+una cadena que identifique su tipo.
+
+Ejecutar este código:
+
+int main()
+{
+IMateriaSource* src = new MateriaSource();
+src->learnMateria(new Ice());
+src->learnMateria(new Cure());
+ICharacter* me = new Character("me");
+AMateria* tmp;
+tmp = src->createMateria("ice");
+me->equip(tmp);
+tmp = src->createMateria("cure");
+me->equip(tmp);
+ICharacter* bob = new Character("bob");
+me->use(0, *bob);
+me->use(1, *bob);
+delete bob;
+delete me;
+delete src;
+return 0;
+}
+
+Debe mostrar:
+$> clang++ -W -Wall -Werror *.cpp
+$> ./a.out | cat -e
+* shoots an ice bolt at bob *$
+* heals bob's wounds *$
+
+Como de costumbre, implementa y entrega más pruebas que las dadas arriba.

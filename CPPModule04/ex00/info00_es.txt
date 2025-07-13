@@ -1,0 +1,46 @@
+Ejercicio 00: Polimorfismo
+Ejercicio : 00
+Polimorfismo
+Directorio de entrega : ex00/
+Archivos a entregar : Makefile, main.cpp, *.cpp, *.{h, hpp}
+Funciones prohibidas : Ninguna
+
+Para cada ejercicio, debes proporcionar las pruebas más completas que puedas.
+Los constructores y destructores de cada clase deben mostrar mensajes específicos. No uses
+el mismo mensaje para todas las clases.
+
+Comienza implementando una clase base simple llamada Animal. Tiene un atributo
+protegido:
+    • std::string type;
+
+Implementa una clase Dog que herede de Animal.
+Implementa una clase Cat que herede de Animal.
+
+Estas dos clases derivadas deben establecer su campo type dependiendo de su nombre. Entonces,
+el type del Dog se inicializará a "Dog", y el type del Cat se inicializará a "Cat".
+El type de la clase Animal puede dejarse vacío o establecerse al valor que elijas.
+Todo animal debe poder usar la función miembro:
+
+makeSound() -> Imprimirá un sonido apropiado (los gatos no ladran).
+
+Ejecutar este código debe imprimir los sonidos específicos de las clases Dog y Cat, no
+el del Animal.
+
+    int main()
+    {
+    const Animal* meta = new Animal();
+    const Animal* j = new Dog();
+    const Animal* i = new Cat();
+    std::cout << j->getType() << " " << std::endl;
+    std::cout << i->getType() << " " << std::endl;
+    i->makeSound(); //¡imprimirá el sonido del gato!
+    j->makeSound();
+    meta->makeSound();
+    ...
+    return 0;
+    }
+    
+Para asegurar que entendiste cómo funciona, implementa una clase WrongCat que herede
+de una clase WrongAnimal. Si reemplazas el Animal y el Cat por los incorrectos
+en el código anterior, el WrongCat debe emitir el sonido de WrongAnimal.
+Implementa y entrega más pruebas que las dadas arriba.

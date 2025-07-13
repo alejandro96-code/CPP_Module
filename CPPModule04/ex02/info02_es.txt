@@ -1,0 +1,11 @@
+Ejercicio 02: Clase abstracta
+Ejercicio : 02
+Clase abstracta
+Directorio de entrega : ex02/
+Archivos a entregar : Archivos del ejercicio anterior + *.cpp, *.{h, hpp}
+Funciones prohibidas : Ninguna
+
+Crear objetos Animal no tiene sentido después de todo. ¡Es cierto, no hacen ningún sonido!
+Para evitar cualquier posible error, la clase Animal por defecto no debe ser instanciable.
+Corrige la clase Animal para que nadie pueda instanciarla. Todo debe funcionar como antes.
+Si quieres, puedes actualizar el nombre de la clase añadiendo un prefijo A a Animal.

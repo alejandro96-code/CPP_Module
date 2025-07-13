@@ -1,0 +1,35 @@
+Ejercicio 01: No quiero incendiar el mundo
+Ejercicio : 01
+No quiero incendiar el mundo
+Directorio de entrega : ex01/
+Archivos a entregar : Archivos del ejercicio anterior + *.cpp, *.{h, hpp}
+Funciones prohibidas : Ninguna
+
+Los constructores y destructores de cada clase deben mostrar mensajes específicos.
+
+Implementa una clase Brain. Contiene un array de 100 std::string llamado ideas.
+De esta manera, Dog y Cat tendrán un atributo privado Brain*.
+
+En la construcción, Dog y Cat crearán su Brain usando new Brain();
+En la destrucción, Dog y Cat eliminarán su Brain.
+
+En tu función main, crea y llena un array de objetos Animal. La mitad serán
+objetos Dog y la otra mitad serán objetos Cat. Al final de la ejecución de tu programa,
+recorre este array y elimina cada Animal. Debes eliminar directamente perros
+y gatos como Animals. Los destructores apropiados deben ser llamados en el orden esperado.
+No olvides verificar las fugas de memoria.
+
+Una copia de un Dog o un Cat no debe ser superficial. ¡Por lo tanto, debes probar que tus copias
+son copias profundas!
+
+    int main()
+    {
+    const Animal* j = new Dog();
+    const Animal* i = new Cat();
+    delete j;//no debe crear una fuga
+    delete i;
+    ...
+    return 0;
+    }
+
+Implementa y entrega más pruebas que las dadas arriba.
