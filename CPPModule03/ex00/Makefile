@@ -15,9 +15,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando main...$(RESET)"
+	@echo "$(YELLOW)Compilando claptrap...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)main compilado!$(RESET)"
+	@echo "$(GREEN)¡claptrap compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -28,9 +28,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando main...$(RESET)"
+	@echo "$(YELLOW)Limpiando claptrap...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡main limpiado!$(RESET)"
+	@echo "$(GREEN)¡claptrap limpiado!$(RESET)"
 
 re: fclean all
 

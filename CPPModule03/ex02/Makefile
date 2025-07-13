@@ -17,9 +17,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando main...$(RESET)"
+	@echo "$(YELLOW)Compilando fragTrap...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)main compilado!$(RESET)"
+	@echo "$(GREEN)¡fragTrap compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -30,9 +30,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando main...$(RESET)"
+	@echo "$(YELLOW)Limpiando fragTrap...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡main limpiado!$(RESET)"
+	@echo "$(GREEN)¡fragTrap limpiado!$(RESET)"
 
 re: fclean all
 
