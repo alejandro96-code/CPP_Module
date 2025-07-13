@@ -37,7 +37,7 @@ int main(void)
     // scav2 = scav1;
     // scav2.guardGate();
     
-    std::cout << "\n--- Destructores ScavTrap (observe el orden inverso) ---" << std::endl;
+    std::cout << "\n--- Destructores (observe el orden inverso) ---" << std::endl;
     
     return 0;
 }
