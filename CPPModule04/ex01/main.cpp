@@ -66,7 +66,7 @@ int main()
     originalDog.showBrainIdeas();
 
     std::cout << "Añadimos una idea nueva: ";
-    originalDog.getBrain()->setIdea(0, "Nueva idea añadida");
+    originalDog.getBrain()->setIdea(0, "Primera idea añadida");
     originalDog.showBrainIdeas();
 
     Dog copiedDog(originalDog);
