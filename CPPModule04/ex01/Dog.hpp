@@ -1,0 +1,25 @@
+#ifndef DOG_HPP
+#define DOG_HPP
+
+#include "Animal.hpp"
+
+class Dog : public Animal
+{
+    public:
+        // Constructor por defecto
+        Dog();
+        
+        // Constructor de copia (forma canónica ortodoxa)
+        Dog(const Dog& other);
+        
+        // Operador de asignación (forma canónica ortodoxa)
+        Dog& operator=(const Dog& other);
+        
+        // Destructor
+        ~Dog();
+
+        // Métodos públicos requeridos
+        void makeSound() const;
+};
+
+#endif
