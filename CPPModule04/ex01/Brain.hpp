@@ -1,12 +1,13 @@
-#ifndef CAT_HPP
-#define CAT_HPP
+#ifndef BRAIN_HPP
+#define BRAIN_HPP
 
-#include "Animal.hpp"
+#include <string>
+#include <iostream>
 
-class Brain : public Animal
+class Brain
 {
     private:
-        std::string ideas[];
+        std::string ideas[100];
 
     public:
         // Constructor por defecto
