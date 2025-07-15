@@ -1,7 +1,7 @@
 #include "Dog.hpp"
 
 // Constructor por defecto
-Dog::Dog() : Animal("Dog")
+Dog::Dog() : AAnimal("Dog")
 {
     this->brain = new Brain();
     this->brain->setIdea(0, "Dog idea 0");
@@ -13,7 +13,7 @@ Dog::Dog() : Animal("Dog")
 }
 
 // Constructor de copia
-Dog::Dog(const Dog& other) : Animal(other)
+Dog::Dog(const Dog& other) : AAnimal(other)
 {
     this->brain = new Brain(*other.brain);
     std::cout << "Dog copy constructor called" << std::endl;
@@ -24,7 +24,7 @@ Dog& Dog::operator=(const Dog& other)
 {
     if (this != &other)
     {
-        Animal::operator=(other);
+        AAnimal::operator=(other);
         delete this->brain;
         this->brain = new Brain(*other.brain);
     }

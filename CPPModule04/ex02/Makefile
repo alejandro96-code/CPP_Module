@@ -1,9 +1,9 @@
 # Variables
-NAME = animal
+NAME = Animal
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCS = 	main.cpp \
-		Animal.cpp \
+		AAnimal.cpp \
 		Dog.cpp \
 		Cat.cpp \
 		Brain.cpp \
@@ -20,9 +20,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando animal...$(RESET)"
+	@echo "$(YELLOW)Compilando Animal...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡animal compilado!$(RESET)"
+	@echo "$(GREEN)¡Animal compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -33,9 +33,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando animal...$(RESET)"
+	@echo "$(YELLOW)Limpiando Animal...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡animal limpiado!$(RESET)"
+	@echo "$(GREEN)¡Animal limpiado!$(RESET)"
 
 re: fclean all
 

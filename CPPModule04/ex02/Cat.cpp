@@ -1,7 +1,7 @@
 #include "Cat.hpp"
 
 // Constructor por defecto
-Cat::Cat() : Animal("Cat")
+Cat::Cat() : AAnimal("Cat")
 {
     this->brain = new Brain();
     this->brain->setIdea(0, "Cat idea 0");
@@ -13,7 +13,7 @@ Cat::Cat() : Animal("Cat")
 }
 
 // Constructor de copia
-Cat::Cat(const Cat& other) : Animal(other)
+Cat::Cat(const Cat& other) : AAnimal(other)
 {
     this->brain = new Brain(*other.brain);
     std::cout << "Cat copy constructor called" << std::endl;
@@ -24,7 +24,7 @@ Cat& Cat::operator=(const Cat& other)
 {
     if (this != &other)
     {
-        Animal::operator=(other);
+        AAnimal::operator=(other);
         delete this->brain;
         this->brain = new Brain(*other.brain);
     }
