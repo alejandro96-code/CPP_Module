@@ -22,6 +22,11 @@ class Brain
         // Destructor
         ~Brain();
 
+        // Métodos para manejar ideas
+        void setIdea(int index, const std::string& idea);
+        std::string getIdea(int index) const;
+        void showSomeIdeas() const;
+
 };
 
 #endif

@@ -4,6 +4,11 @@
 Cat::Cat() : Animal("Cat")
 {
     this->brain = new Brain();
+    this->brain->setIdea(0, "Cat idea 0");
+    this->brain->setIdea(1, "Cat idea 1");
+    this->brain->setIdea(2, "Cat idea 2");
+    this->brain->setIdea(3, "Cat idea 3");
+    this->brain->setIdea(4, "Cat idea 4");
     std::cout << "Cat constructor called" << std::endl;
 }
 
@@ -38,4 +43,16 @@ Cat::~Cat()
 void Cat::makeSound() const
 {
     std::cout << "Miau miau miau" << std::endl;
+}
+
+// Métodos para acceder al Brain
+Brain* Cat::getBrain() const
+{
+    return this->brain;
+}
+
+void Cat::showBrainIdeas() const
+{
+    std::cout << "Cat's ";
+    this->brain->showSomeIdeas();
 }

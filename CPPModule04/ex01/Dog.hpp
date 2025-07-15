@@ -24,6 +24,11 @@ class Dog : public Animal
 
         // Métodos públicos requeridos
         void makeSound() const;
+        
+        // Métodos para acceder al Brain
+        Brain* getBrain() const;
+        void showBrainIdeas() const;
+
 };
 
 #endif

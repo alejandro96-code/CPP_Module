@@ -39,3 +39,38 @@ Brain::~Brain()
 {
     std::cout << "Brain destructor called" << std::endl;
 }
+
+// Métodos para manejar ideas
+void Brain::setIdea(int index, const std::string& idea)
+{
+    if (index >= 0 && index < 100)
+    {
+        this->ideas[index] = idea;
+    }
+}
+
+std::string Brain::getIdea(int index) const
+{
+    if (index >= 0 && index < 100)
+    {
+        return this->ideas[index];
+    }
+    return "";
+}
+
+void Brain::showSomeIdeas() const
+{
+    std::cout << "Brain ideas: \n";
+    for (int i = 0; i < 5; i++)  // Mostrar solo las primeras 5 ideas
+    {
+        if (!this->ideas[i].empty())
+        {
+            std::cout << "[" << i << ": " << this->ideas[i] << "] \n";
+        }
+        else
+        {
+            std::cout << "[" << i << ": empty] \n";
+        }
+    }
+    std::cout << std::endl;
+}
