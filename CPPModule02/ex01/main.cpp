@@ -8,7 +8,7 @@ int main( void )
     Fixed const c( 42.42f ); //construccion del objeto con valor 42.42f
     Fixed const d( b ); //construccion del objeto "d" copiando al "b" (10)
 
-    a = Fixed( 1234.4321f ); //dandole un valor "a"
+    a = Fixed( 1234.4321f ); //dandole un valor a "a"
 
     //improsion de los valores
     std::cout << "a is " << a << std::endl;

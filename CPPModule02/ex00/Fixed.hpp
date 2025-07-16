@@ -15,13 +15,10 @@ class Fixed
     
         //contructor por defecto:
         Fixed();
-
-        //contructor con parametro:W
+        //contructor con parametro:
         Fixed(const Fixed& other);
-
         //sobrecarga del operador de asignación de copia
         Fixed& operator=(const Fixed& other);
-
         //destructor
         ~Fixed();
 
