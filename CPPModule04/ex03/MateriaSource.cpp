@@ -6,6 +6,7 @@ MateriaSource::MateriaSource()
         templates[i] = NULL;
 }
 
+//Esta funcion no se usa
 MateriaSource::MateriaSource(const MateriaSource& other)
 {
     for (int i = 0; i < 4; i++)
@@ -17,6 +18,7 @@ MateriaSource::MateriaSource(const MateriaSource& other)
     }
 }
 
+//Esta funcion no se usa
 MateriaSource& MateriaSource::operator=(const MateriaSource& other)
 {
     if (this != &other)

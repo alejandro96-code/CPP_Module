@@ -3,10 +3,10 @@
 
 AMateria::AMateria(std::string const & type) : type(type){}
 AMateria::AMateria() : type(""){}
+AMateria::~AMateria(){}
 
-//no lo usamos
-AMateria::AMateria(const AMateria& other) : type(other.type){}
-AMateria& AMateria::operator=(const AMateria& other)
+AMateria::AMateria(const AMateria& other) : type(other.type){} //Esta funcion no se usa
+AMateria& AMateria::operator=(const AMateria& other) //Esta funcion no se usa
 {
     if (this != &other)
     {
@@ -15,7 +15,6 @@ AMateria& AMateria::operator=(const AMateria& other)
     return *this;
 }
 
-AMateria::~AMateria(){}
 
 std::string const & AMateria::getType() const
 {

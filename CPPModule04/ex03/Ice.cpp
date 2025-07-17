@@ -3,9 +3,8 @@
 
 // forma canonica ortodoxa
 Ice::Ice() : AMateria("ice"){}
-Ice::Ice(const Ice& other) : AMateria(other){}
-Ice::~Ice(){}
-Ice& Ice::operator=(const Ice& other)
+Ice::Ice(const Ice& other) : AMateria(other){} //Esta funcion no se usa
+Ice& Ice::operator=(const Ice& other) //Esta funcion no se usa
 {
     if (this != &other)
     {
@@ -13,6 +12,7 @@ Ice& Ice::operator=(const Ice& other)
     }
     return *this;
 }
+Ice::~Ice(){}
 
 //metodo clone y metodo use
 AMateria* Ice::clone() const

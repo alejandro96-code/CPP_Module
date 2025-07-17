@@ -3,9 +3,8 @@
 
 // forma canonica ortodoxa
 Cure::Cure() : AMateria("cure"){}
-Cure::Cure(const Cure& other) : AMateria(other){}
-Cure::~Cure(){}
-Cure& Cure::operator=(const Cure& other)
+Cure::Cure(const Cure& other) : AMateria(other){} //Esta funcion no se usa
+Cure& Cure::operator=(const Cure& other) //Esta funcion no se usa
 {
     if (this != &other)
     {
@@ -13,6 +12,7 @@ Cure& Cure::operator=(const Cure& other)
     }
     return *this;
 }
+Cure::~Cure(){}
 
 //metodo clone y metodo use
 AMateria* Cure::clone() const

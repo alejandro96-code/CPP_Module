@@ -1,5 +1,6 @@
 #include "Character.hpp"
 
+//Esta funcion no se usa
 Character::Character() : name("default")
 {
     for (int i = 0; i < 4; i++)
@@ -12,6 +13,7 @@ Character::Character(std::string const & name) : name(name)
         inventory[i] = NULL;
 }
 
+//Esta funcion no se usa
 Character::Character(const Character& other) : name(other.name)
 {
     for (int i = 0; i < 4; i++)
@@ -23,6 +25,7 @@ Character::Character(const Character& other) : name(other.name)
     }
 }
 
+//Esta funcion no se usa
 Character& Character::operator=(const Character& other)
 {
     if (this != &other)
@@ -81,6 +84,7 @@ void Character::equip(AMateria* m)
     // Si llegamos aquí, el inventario está lleno
 }
 
+//Esta funcion no se usa
 void Character::unequip(int idx)
 {
     if (idx >= 0 && idx < 4 && inventory[idx])
