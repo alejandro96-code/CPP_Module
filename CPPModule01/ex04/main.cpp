@@ -2,11 +2,6 @@
 #include <string>
 #include <fstream>
 
-// Declaraciones de funciones
-std::string readFile(const std::string& filename);
-std::string replaceAll(const std::string& content, const std::string& s1, const std::string& s2);
-bool writeFile(const std::string& filename, const std::string& content);
-
 int main(int argc, char **argv)
 {
 	if(argc != 4) {
@@ -62,6 +57,3 @@ int main(int argc, char **argv)
 
 	return (0);
 }
-
-
-//./programa archivo.txt "hello" "hi"
