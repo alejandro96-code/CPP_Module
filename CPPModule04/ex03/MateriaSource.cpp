@@ -64,10 +64,12 @@ void MateriaSource::learnMateria(AMateria* m)
         if (templates[i] == NULL)
         {
             templates[i] = m->clone();
+            delete m;
             return;
         }
     }
     // Si llegamos aquí, ya tenemos 4 plantillas
+    delete m;
 }
 
 AMateria* MateriaSource::createMateria(std::string const & type)
