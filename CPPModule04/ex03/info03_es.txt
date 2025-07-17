@@ -23,7 +23,9 @@ miembro necesarias.
     virtual void use(ICharacter& target);
     };
 
-Implementa las clases concretas para Materias: Ice y Cure. Usa sus nombres en minúsculas ("ice" para Ice, "cure" para Cure) para establecer sus tipos. Por supuesto, su función miembro
+Implementa las clases concretas para Materias: Ice y Cure.
+Usa sus nombres en minúsculas ("ice" para Ice, "cure" para Cure) para establecer sus tipos.
+Por supuesto, su función miembro
 clone() devolverá una nueva instancia del mismo tipo (es decir, si clonas una Materia Ice,
 obtendrás una nueva Materia Ice).
 
