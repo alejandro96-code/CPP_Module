@@ -1,6 +1,5 @@
 #objs
 *.o
-.vscode
 
 #CPPMODULE00
 megaphone
