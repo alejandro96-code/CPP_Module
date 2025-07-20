@@ -26,6 +26,8 @@ class ScavTrap : virtual public ClapTrap
         
         // Habilidad especial de ScavTrap
         void guardGate();
+
+        int getDefaultEnergyPoints() const;
 };
 
 #endif

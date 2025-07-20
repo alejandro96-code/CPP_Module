@@ -67,3 +67,5 @@ void ScavTrap::guardGate()
      std::cout  << "ScavTrap " << this->name
                 << " is now in Gate keeper mode" << std::endl;
 }
+
+int ScavTrap::getDefaultEnergyPoints() const { return this->energyPoints; }

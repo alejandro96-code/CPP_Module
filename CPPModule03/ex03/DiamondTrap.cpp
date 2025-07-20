@@ -3,10 +3,12 @@
 // Constructor por defecto
 DiamondTrap::DiamondTrap() : ClapTrap("Default_clap_name"), ScavTrap(), FragTrap()
 {
+    ScavTrap temp;
+
     this->name = "Default";
-    this->hitPoints = FragTrap::hitPoints;      // 100 de FragTrap
-    this->energyPoints = ScavTrap::energyPoints; // 50 de ScavTrap  
-    this->attackDamage = FragTrap::attackDamage; // 30 de FragTrap
+    this->hitPoints = FragTrap::hitPoints;              // 100 de FragTrap
+    this->energyPoints = temp.getDefaultEnergyPoints(); // 50 de ScavTrap  
+    this->attackDamage = FragTrap::attackDamage;        // 30 de FragTrap
     
     std::cout << "DiamondTrap default constructor called" << std::endl;
 }
@@ -14,10 +16,12 @@ DiamondTrap::DiamondTrap() : ClapTrap("Default_clap_name"), ScavTrap(), FragTrap
 // Constructor con parámetro
 DiamondTrap::DiamondTrap(const std::string& name) : ClapTrap(name + "_clap_name"), ScavTrap(name), FragTrap(name) 
 {
+    ScavTrap temp;
+
     this->name = name;
-    this->hitPoints = FragTrap::hitPoints;      // 100 de FragTrap
-    this->energyPoints = ScavTrap::energyPoints; // 50 de ScavTrap  
-    this->attackDamage = FragTrap::attackDamage; // 30 de FragTrap
+    this->hitPoints = FragTrap::hitPoints;              // 100 de FragTrap
+    this->energyPoints = temp.getDefaultEnergyPoints(); // 50 de ScavTrap  
+    this->attackDamage = FragTrap::attackDamage;        // 30 de FragTrap
     
     std::cout   << "DiamondTrap " << this->name
                 << " constructor called" << std::endl;
@@ -70,4 +74,3 @@ void DiamondTrap::showStats()
     std::cout   << "  Energy Points = " << this->energyPoints << std::endl;
     std::cout   << "  Attack Damage = " << this->attackDamage << std::endl;
 }
-

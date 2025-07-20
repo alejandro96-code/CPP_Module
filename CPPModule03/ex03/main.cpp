@@ -8,17 +8,13 @@ int main(void)
     std::cout << "\n--- Creación de DiamondTrap ---" << std::endl;
     DiamondTrap diamond1;
     DiamondTrap diamond2("Hybrid");
-
-    std::cout << "\n--- Constructor de copia ---" << std::endl;
-    DiamondTrap diamond3(diamond1);
-    DiamondTrap diamond4(diamond2);
     
-    // std::cout << "\n--- Prueba de atributos combinados ---" << std::endl;
-    // std::cout << "DiamondTrap debería tener:" << std::endl;
-    // std::cout << "- HP: 100 (FragTrap)" << std::endl;
-    // std::cout << "- Energy: 50 (ScavTrap)" << std::endl;
-    // std::cout << "- Attack: 30 (FragTrap)" << std::endl;
-    // std::cout << "- attack(): de ScavTrap" << std::endl;
+    std::cout << "\n--- Prueba de atributos combinados ---" << std::endl;
+    std::cout << "DiamondTrap debería tener:" << std::endl;
+    std::cout << "- HP: 100 (FragTrap)" << std::endl;
+    std::cout << "- Energy: 50 (ScavTrap)" << std::endl;
+    std::cout << "- Attack: 30 (FragTrap)" << std::endl;
+    std::cout << "- attack(): de ScavTrap" << std::endl;
     
     std::cout << "\n--- Estadísticas iniciales ---" << std::endl;
     diamond1.showStats();
