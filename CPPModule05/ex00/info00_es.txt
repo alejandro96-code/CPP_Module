@@ -1,0 +1,39 @@
+Ejercicio : 00
+¡Mamá, cuando crezca, quiero ser un burócrata!
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, main.cpp, Bureaucrat.{h, hpp}, Bureaucrat.cpp
+Funciones prohibidas: Ninguna
+
+
+Vamos a diseñar una pesadilla artificial de oficinas, pasillos, formularios y colas de espera.
+¿Suena divertido? ¿No? Mala suerte.
+
+Primero, comienza con el engranaje más pequeño en esta vasta máquina burocrática: el Bureaucrat.
+Un Bureaucrat debe tener:
+• Un nombre constante.
+• Un grado que va desde 1 (el grado más alto posible) hasta 150 (el grado más bajo posible).
+Cualquier intento de instanciar un Bureaucrat con un grado inválido debe lanzar una excepción:
+
+ya sea Bureaucrat::GradeTooHighException o Bureaucrat::GradeTooLowException.
+
+Proporcionarás getters para ambos atributos: getName() y getGrade(). También debes
+implementar dos funciones miembro para incrementar o decrementar el grado del burócrata.
+Si el grado sale del rango, ambas funciones deben lanzar las mismas excepciones que el
+constructor.
+Recuerda, ya que el grado 1 es el más alto y 150 el más bajo,
+incrementar un grado 3 debería resultar en un grado 2 para el burócrata.
+
+Las excepciones lanzadas deben ser capturables usando bloques try y catch:
+try
+{
+/* hacer algo con burócratas */
+}
+catch (std::exception & e)
+{
+/* manejar excepción */
+}
+
+Debes implementar una sobrecarga del operador de inserción (<<) para imprimir la salida en el
+siguiente formato (sin los corchetes angulares):
+<nombre>, bureaucrat grade <grado>.
+Como siempre, envía algunas pruebas para demostrar que todo funciona como se esperaba.
