@@ -1,0 +1,40 @@
+Ejercicio 01: ¡Formen fila, reclutas!
+Ejercicio: 01
+¡Formen fila, reclutas!
+Directorio de entrega: ex01/
+Archivos a entregar: Archivos del ejercicio anterior + Form.{h, hpp}, Form.cpp
+Funciones prohibidas: Ninguna
+
+Ahora que tienes burócratas, démosles algo que hacer. ¿Qué mejor actividad
+podría haber que rellenar una pila de formularios?
+
+Vamos a crear una clase Form. Tiene:
+• Un nombre constante.
+• Un booleano que indica si está firmado (en la construcción, no lo está).
+• Una calificación constante requerida para firmarlo.
+• Una calificación constante requerida para ejecutarlo.
+
+Todos estos atributos son privados, no protegidos.
+
+Las calificaciones del Form siguen las mismas reglas que las del Bureaucrat. Por lo tanto, se
+lanzarán las siguientes excepciones si la calificación de un formulario está fuera de los límites:
+Form::GradeTooHighException y Form::GradeTooLowException.
+
+Como antes, escribe getters para todos los atributos y sobrecarga el operador de inserción («)
+para imprimir toda la información del formulario.
+
+Además, agrega una función miembro beSigned() al Form que tome un Bureaucrat como
+parámetro. Cambia el estado del formulario a firmado si la calificación del burócrata es lo
+suficientemente alta (mayor o igual a la requerida). Recuerda, la calificación 1 es mayor que
+la calificación 2.
+Si la calificación es demasiado baja, lanza una Form::GradeTooLowException.
+
+Luego, modifica la función miembro signForm() en la clase Bureaucrat. Esta función debe
+llamar a Form::beSigned() para intentar firmar el formulario. Si el formulario se firma
+con éxito, imprimirá algo como:
+<bureaucrat> firmó <form>
+
+De lo contrario, imprimirá algo como:
+<bureaucrat> no pudo firmar <form> porque <razón>.
+
+Implementa y entrega algunas pruebas para asegurar que todo funciona como se espera.
