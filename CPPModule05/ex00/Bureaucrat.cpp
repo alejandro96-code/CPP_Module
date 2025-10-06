@@ -1,6 +1,6 @@
 #include "Bureaucrat.hpp"
 
-Bureaucrat::Bureaucrat(const std::string& name, int grade) : name(name) // Constructor por defecto
+Bureaucrat::Bureaucrat(const std::string& name, int grade) : name(name) // Constructor
 {
     if (grade < 1)
         throw GradeTooHighException();
@@ -52,20 +52,17 @@ void Bureaucrat::decrementGrade() // Decrementar grado
     this->grade++;
 }
 
-// Excepciones alta
-const char* Bureaucrat::GradeTooHighException::what() const throw()
+const char* Bureaucrat::GradeTooHighException::what() const throw() // Excepciones alta
 {
     return ("The maximum grade is 1");
 }
 
-// Excepciones baja
-const char* Bureaucrat::GradeTooLowException::what() const throw()
+const char* Bureaucrat::GradeTooLowException::what() const throw() // Excepciones baja
 {
     return "The minimum grade is 150";
 }
 
-// Operador <<
-std::ostream& operator<<(std::ostream& out, const Bureaucrat& bureaucrat)
+std::ostream& operator<<(std::ostream& out, const Bureaucrat& bureaucrat) // Operador <<
 {
     out << "The bureaucrat "<< bureaucrat.getName() << ", has grade " << bureaucrat.getGrade();
     return out;

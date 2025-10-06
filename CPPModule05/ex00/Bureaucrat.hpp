@@ -10,9 +10,9 @@ class Bureaucrat
     private:
         const std::string name;  
         int grade;
+
     
     public:
-        
         Bureaucrat(const std::string& name, int grade); // Constructor por defecto
         Bureaucrat(const Bureaucrat& other); // Constructor de copia
         Bureaucrat& operator=(const Bureaucrat& other); // Constructor de asignación
@@ -36,7 +36,6 @@ class Bureaucrat
         };
 };
 
-// Operador <<
-std::ostream& operator<<(std::ostream& out, const Bureaucrat& bureaucrat);
+std::ostream& operator<<(std::ostream& out, const Bureaucrat& bureaucrat); // Operador <<
 
 #endif
