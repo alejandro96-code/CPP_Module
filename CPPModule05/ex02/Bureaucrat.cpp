@@ -1,5 +1,5 @@
 #include "Bureaucrat.hpp"
-#include "Form.hpp"
+#include "AForm.hpp"
 
 Bureaucrat::Bureaucrat(const std::string& name, int grade) : name(name) // Constructor
 {
@@ -63,6 +63,19 @@ void Bureaucrat::signForm(Form& form) // Método para firmar formularios
     catch (const std::exception& e)
     {
         std::cout << this->name << " couldn't sign " << form.getName() << " because " << e.what() << std::endl;
+    }
+}
+
+void Bureaucrat::executeForm(Form const & form) const // Método para ejecutar formularios
+{
+    try
+    {
+        form.execute(*this);
+        std::cout << this->name << " executed " << form.getName() << std::endl;
+    }
+    catch (const std::exception& e)
+    {
+        std::cout << this->name << " couldn't execute " << form.getName() << " because " << e.what() << std::endl;
     }
 }
 

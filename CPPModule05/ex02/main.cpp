@@ -1,13 +1,21 @@
 #include "Bureaucrat.hpp"
-#include "Form.hpp"
+#include "AForm.hpp"
+#include "ShrubberyCreationForm.hpp"
+#include "RobotomyRequestForm.hpp"
+#include "PresidentialPardonForm.hpp"
 
 int main()
 {
-    //creacion normal entre 1 y 150
+    // Prueba 1: Crear un ShrubberyCreationForm y ejecutarlo correctamente
     try
     {
-        Form form1("formulario_1", 50, 60);
+        Bureaucrat john("Alex", 130);
+        ShrubberyCreationForm form1("home");
+        
         std::cout << form1 << std::endl;
+        john.signForm(form1);
+        std::cout << form1 << std::endl;
+        john.executeForm(form1);
     }
     catch (std::exception& e)
     {
@@ -15,35 +23,46 @@ int main()
     }
     std::cout << std::endl;
 
-    //mala creacion del formulario valor de grade de firma 151
     try
     {
-        Form form2("formulario_2", 151, 60);
-        std::cout << form2 << std::endl;
+    Bureaucrat john("John", 20);
+    RobotomyRequestForm form1("robotformulario");
+    
+    std::cout << form1 << std::endl;
+    john.signForm(form1);
+    std::cout << form1 << std::endl;
+    john.executeForm(form1);
     }
     catch (std::exception& e)
     {
         std::cout << "Exception: " << e.what() << std::endl;
     }
     std::cout << std::endl;
-
-    //mala creacion del formulario valor de grade de ejecución > 151
+    
     try
     {
-        Form form2("formulario_2", 100, 151);
-        std::cout << form2 << std::endl;
+    Bureaucrat john("Javi", 10);
+    PresidentialPardonForm form1("presidentialformulario");
+    
+    std::cout << form1 << std::endl;
+    john.signForm(form1);
+    std::cout << form1 << std::endl;
+    john.executeForm(form1);
     }
     catch (std::exception& e)
     {
         std::cout << "Exception: " << e.what() << std::endl;
     }
-    std::cout << std::endl;
 
-    //mala creacion del formulario valor de grade de firma < 1
+    /*
+    // Prueba 2: Intentar ejecutar sin firmar
     try
     {
-        Form form3("formulario_3", 0, 60);
-        std::cout << form3 << std::endl;
+        std::cout << "=== Test 2: ShrubberyCreationForm - Not Signed ===" << std::endl;
+        Bureaucrat alice("Alice", 100);
+        ShrubberyCreationForm form1("garden");
+        
+        alice.executeForm(form1);
     }
     catch (std::exception& e)
     {
@@ -51,11 +70,16 @@ int main()
     }
     std::cout << std::endl;
 
-    //mala creacion del formulario valor de grade de ejecución < 1
+    // Prueba 3: Burócrata con grado insuficiente para ejecutar
     try
     {
-        Form form4("formulario_4", 100, 0);
-        std::cout << form4 << std::endl;
+        std::cout << "=== Test 3: ShrubberyCreationForm - Grade Too Low ===" << std::endl;
+        Bureaucrat bob("Bob", 140);
+        ShrubberyCreationForm form1("park");
+        
+        std::cout << form1 << std::endl;
+        bob.signForm(form1);
+        bob.executeForm(form1);
     }
     catch (std::exception& e)
     {
@@ -63,35 +87,20 @@ int main()
     }
     std::cout << std::endl;
 
-    //un burocrata firmando un documento correctamente
+    // Prueba 4: Burócrata con grado insuficiente para firmar
     try
     {
-        Bureaucrat bureaucrat5("Alejandro", 10);
-        Form form5("formulario_5", 40, 150);
-        std::cout << form5 << std::endl;
-        bureaucrat5.signForm(form5);
-        std::cout << form5 << std::endl;
+        std::cout << "=== Test 4: ShrubberyCreationForm - Cannot Sign ===" << std::endl;
+        Bureaucrat charlie("Charlie", 150);
+        ShrubberyCreationForm form1("office");
+        
+        charlie.signForm(form1);
     }
     catch (std::exception& e)
     {
         std::cout << "Exception: " << e.what() << std::endl;
     }
     std::cout << std::endl;
-
-    //error burocrata no puede firmar
-    try
-    {
-        Bureaucrat bureaucrat6("Jose", 80);
-        Form form6("formulario_6", 40, 150);
-        bureaucrat6.signForm(form6);
-    }
-    catch (std::exception& e)
-    {
-        std::cout << "Exception: " << e.what() << std::endl;
-    }
-    std::cout << std::endl;
-
-
-
+*/
     return 0;
 }

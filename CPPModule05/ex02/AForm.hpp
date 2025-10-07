@@ -5,7 +5,8 @@
 #include <iostream>
 #include <exception>
 
-class Bureaucrat; // Forward declaration
+//declaracion anticipada para emitar bucle infinito
+class Bureaucrat;
 
 class Form
 {
@@ -27,9 +28,9 @@ class Form
         int getGradeToSign() const;
         int getGradeToExecute() const;
 
-        // Método para firmar el formulario
-        void beSigned(const Bureaucrat& bureaucrat);
         
+        void beSigned(const Bureaucrat& bureaucrat); // Método para firmar el formulario
+        virtual void execute(Bureaucrat const & executor) const = 0; // Método virtual para ejecutar el formulario
         
         class GradeTooHighException : public std::exception //excepcion alta
         {

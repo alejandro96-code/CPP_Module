@@ -11,12 +11,15 @@ renombrada a AForm. Ten en cuenta que los atributos del formulario deben permane
 que pertenecen a la clase base.
 
 Añade las siguientes clases concretas:
+
 • ShrubberyCreationForm: Grados requeridos: firmar 145, ejecutar 137
 Crea un archivo <target>_shrubbery en el directorio de trabajo y escribe árboles ASCII
 dentro de él.
+
 • RobotomyRequestForm: Grados requeridos: firmar 72, ejecutar 45
 Hace algunos ruidos de perforación, luego informa que <target> ha sido robotomizado
 exitosamente el 50% de las veces. De lo contrario, informa que la robotomización falló.
+
 • PresidentialPardonForm: Grados requeridos: firmar 25, ejecutar 5
 Informa que <target> ha sido perdonado por Zaphod Beeblebrox.
 

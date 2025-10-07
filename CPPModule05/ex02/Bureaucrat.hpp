@@ -28,6 +28,7 @@ class Bureaucrat
         void decrementGrade();  // Aumenta el número (empeora el grado)
         
         void signForm(Form& form); // Firmar formularios
+        void executeForm(Form const & form) const; // Ejecutar formularios
         
         class GradeTooHighException : public std::exception //excepcion alta
         {
