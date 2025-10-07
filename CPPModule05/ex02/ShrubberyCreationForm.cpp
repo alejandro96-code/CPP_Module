@@ -47,14 +47,17 @@ void ShrubberyCreationForm::execute(const Bureaucrat& executor) const
     {
         throw std::runtime_error("Could not create file");
     }
-    file << "      /\\./\\" << std::endl;
-    file << "     /  |  \\" << std::endl;
-    file << "    /   |   \\" << std::endl;
-    file << "   /    |    \\" << std::endl;
-    file << "  /     |     \\" << std::endl;
-    file << " /______|______\\" << std::endl;
+    file << "        *" << std::endl;
+    file << "       /|\\" << std::endl;
+    file << "      / |*\\" << std::endl;
+    file << "     /* |  \\" << std::endl;
+    file << "    /   |*  \\" << std::endl;
+    file << "   /  * |    \\" << std::endl;
+    file << "  /     |  *  \\" << std::endl;
+    file << " /__*___|_____*\\" << std::endl;
     file << "       |||" << std::endl;
     file << "       |||" << std::endl;
+    file << " ---------------" << std::endl;
     file << std::endl;
     file.close();
 }
