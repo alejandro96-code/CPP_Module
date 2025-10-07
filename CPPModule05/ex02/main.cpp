@@ -6,16 +6,15 @@
 
 int main()
 {
+    Bureaucrat alex("Alex", 1);
     // Prueba 1: Crear un ShrubberyCreationForm y ejecutarlo correctamente
     try
     {
-        Bureaucrat john("Alex", 130);
         ShrubberyCreationForm form1("home");
-        
         std::cout << form1 << std::endl;
-        john.signForm(form1);
+        alex.signForm(form1);
         std::cout << form1 << std::endl;
-        john.executeForm(form1);
+        alex.executeForm(form1);
     }
     catch (std::exception& e)
     {
@@ -25,13 +24,11 @@ int main()
 
     try
     {
-    Bureaucrat john("John", 20);
-    RobotomyRequestForm form1("robotformulario");
-    
-    std::cout << form1 << std::endl;
-    john.signForm(form1);
-    std::cout << form1 << std::endl;
-    john.executeForm(form1);
+        RobotomyRequestForm form1("robotformulario");
+        std::cout << form1 << std::endl;
+        alex.signForm(form1);
+        std::cout << form1 << std::endl;
+        alex.executeForm(form1);
     }
     catch (std::exception& e)
     {
@@ -41,13 +38,11 @@ int main()
     
     try
     {
-    Bureaucrat john("Javi", 10);
-    PresidentialPardonForm form1("presidentialformulario");
-    
-    std::cout << form1 << std::endl;
-    john.signForm(form1);
-    std::cout << form1 << std::endl;
-    john.executeForm(form1);
+        PresidentialPardonForm form1("presidentialformulario");
+        std::cout << form1 << std::endl;
+        alex.signForm(form1);
+        std::cout << form1 << std::endl;
+        alex.executeForm(form1);
     }
     catch (std::exception& e)
     {

@@ -1,5 +1,7 @@
 #include "RobotomyRequestForm.hpp"
 #include "Bureaucrat.hpp"
+#include <cstdlib>
+#include <ctime>
 
 // Constructor
 RobotomyRequestForm::RobotomyRequestForm(const std::string& target): Form("RobotomyRequestForm", 72, 45), target(target){}
@@ -33,19 +35,16 @@ void RobotomyRequestForm::execute(const Bureaucrat& executor) const
         throw Form::GradeTooLowException();
     }
     
-    // Crear el archivo <target>_shrubbery
-    std::string filename = target + "_RobotomyRequest";
-    std::ofstream file(filename.c_str());
+    std::cout << "* drilling noises *" << std::endl;
     
-    if (!file.is_open())
+    // 50% de probabilidad de éxito
+    std::srand(std::time(0));
+    if (std::rand() % 2 == 0)
     {
-        throw std::runtime_error("Could not create file");
+        std::cout << target << " has been robotomized successfully" << std::endl;
     }
-    file << "Ruidos raros "<< std::endl;
-    file << "Ruidos raros "<< std::endl;
-    file << "Ruidos raros "<< std::endl;
-    file << "Ruidos raros "<< std::endl;
-    file << "Ruidos raros "<< std::endl;
-    file << std::endl;
-    file.close();
+    else
+    {
+        std::cout << "The robotomy failed on " << target << std::endl;
+    }
 }

@@ -2,7 +2,7 @@
 #include "Bureaucrat.hpp"
 
 // Constructor
-PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("PresidentialPardonForm", 72, 45), target(target){}
+PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("PresidentialPardonForm", 25, 5), target(target){}
 
 // Constructor de copia
 PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& other): Form(other), target(other.target){}
@@ -33,15 +33,5 @@ void PresidentialPardonForm::execute(const Bureaucrat& executor) const
         throw Form::GradeTooLowException();
     }
     
-    // Crear el archivo <target>_shrubbery
-    std::string filename = target + "_RobotomyRequest";
-    std::ofstream file(filename.c_str());
-    
-    if (!file.is_open())
-    {
-        throw std::runtime_error("Could not create file");
-    }
-    file << "Informs that <target> has been pardoned by Zaphod Beeblebrox "<< std::endl;
-    file << std::endl;
-    file.close();
+    std::cout << target << " has been pardoned by Zaphod Beeblebrox" << std::endl;
 }
