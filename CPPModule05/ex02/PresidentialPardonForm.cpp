@@ -6,7 +6,7 @@ PresidentialPardonForm::PresidentialPardonForm() : Form("Presidential Pardon", 2
     std::cout << "PresidentialPardonForm default constructor called" << std::endl;
 }
 
-// Constructor
+// // Constructor por paramentros
 PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("Presidential Pardon", 25, 5), target(target){}
 
 // Constructor de copia

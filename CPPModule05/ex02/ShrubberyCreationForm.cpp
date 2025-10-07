@@ -7,7 +7,7 @@ ShrubberyCreationForm::ShrubberyCreationForm() : Form("Shrubbery Creation", 145,
     std::cout << "ShrubberyCreationForm default constructor called" << std::endl;
 }
 
-// Constructor
+// Constructor por paramentros
 ShrubberyCreationForm::ShrubberyCreationForm(const std::string& target): Form("ShrubberyCreationForm", 145, 137), target(target){}
 
 // Constructor de copia

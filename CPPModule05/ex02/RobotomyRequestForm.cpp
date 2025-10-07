@@ -8,7 +8,7 @@ RobotomyRequestForm::RobotomyRequestForm() : Form("Robotomy Request", 72, 45), t
     std::cout << "RobotomyRequestForm default constructor called" << std::endl;
 }
 
-// Constructor
+// Constructor por paramentros
 RobotomyRequestForm::RobotomyRequestForm(const std::string& target): Form("RobotomyRequestForm", 72, 45), target(target){}
 
 // Constructor de copia
