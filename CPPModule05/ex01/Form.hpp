@@ -5,7 +5,8 @@
 #include <iostream>
 #include <exception>
 
-class Bureaucrat; // Forward declaration
+//debido al metodo beSigned que necesita un objeto burocrata
+class Bureaucrat; 
 
 class Form
 {

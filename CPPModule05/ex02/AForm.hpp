@@ -5,7 +5,7 @@
 #include <iostream>
 #include <exception>
 
-//declaracion anticipada para emitar bucle infinito
+//debido al metodo beSigned que necesita un objeto burocrata
 class Bureaucrat;
 
 class Form
