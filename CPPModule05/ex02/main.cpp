@@ -7,10 +7,10 @@
 int main()
 {
     Bureaucrat alex("Alex", 1);
-    // Prueba 1: Crear un ShrubberyCreationForm y ejecutarlo correctamente
+    //Bureaucrat alex("alex_jhon", 140);
     try
     {
-        ShrubberyCreationForm form1("home");
+        ShrubberyCreationForm form1("shrubbery_formulario_42");
         std::cout << form1 << std::endl;
         alex.signForm(form1);
         std::cout << form1 << std::endl;
@@ -24,7 +24,7 @@ int main()
 
     try
     {
-        RobotomyRequestForm form1("robotformulario");
+        RobotomyRequestForm form1("robotomy_formulario_42");
         std::cout << form1 << std::endl;
         alex.signForm(form1);
         std::cout << form1 << std::endl;
@@ -38,7 +38,7 @@ int main()
     
     try
     {
-        PresidentialPardonForm form1("presidentialformulario");
+        PresidentialPardonForm form1("presidential_formulario_42");
         std::cout << form1 << std::endl;
         alex.signForm(form1);
         std::cout << form1 << std::endl;
@@ -49,53 +49,5 @@ int main()
         std::cout << "Exception: " << e.what() << std::endl;
     }
 
-    /*
-    // Prueba 2: Intentar ejecutar sin firmar
-    try
-    {
-        std::cout << "=== Test 2: ShrubberyCreationForm - Not Signed ===" << std::endl;
-        Bureaucrat alice("Alice", 100);
-        ShrubberyCreationForm form1("garden");
-        
-        alice.executeForm(form1);
-    }
-    catch (std::exception& e)
-    {
-        std::cout << "Exception: " << e.what() << std::endl;
-    }
-    std::cout << std::endl;
-
-    // Prueba 3: Burócrata con grado insuficiente para ejecutar
-    try
-    {
-        std::cout << "=== Test 3: ShrubberyCreationForm - Grade Too Low ===" << std::endl;
-        Bureaucrat bob("Bob", 140);
-        ShrubberyCreationForm form1("park");
-        
-        std::cout << form1 << std::endl;
-        bob.signForm(form1);
-        bob.executeForm(form1);
-    }
-    catch (std::exception& e)
-    {
-        std::cout << "Exception: " << e.what() << std::endl;
-    }
-    std::cout << std::endl;
-
-    // Prueba 4: Burócrata con grado insuficiente para firmar
-    try
-    {
-        std::cout << "=== Test 4: ShrubberyCreationForm - Cannot Sign ===" << std::endl;
-        Bureaucrat charlie("Charlie", 150);
-        ShrubberyCreationForm form1("office");
-        
-        charlie.signForm(form1);
-    }
-    catch (std::exception& e)
-    {
-        std::cout << "Exception: " << e.what() << std::endl;
-    }
-    std::cout << std::endl;
-*/
     return 0;
 }
