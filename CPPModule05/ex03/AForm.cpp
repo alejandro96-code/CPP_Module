@@ -1,6 +1,11 @@
 #include "AForm.hpp"
 #include "Bureaucrat.hpp"
 
+Form::Form() : nameForm("Default AForm"), isSigned(false), gradeSigned(150), gradeExecute(150) // Constructor por defecto
+{
+    std::cout << "AForm " << this->nameForm << " default constructor called" << std::endl;
+}
+
 Form::Form(const std::string& nameForm, int gradeSigned, int gradeExecute) 
     : nameForm(nameForm), isSigned(false), gradeSigned(gradeSigned), gradeExecute(gradeExecute)
 {

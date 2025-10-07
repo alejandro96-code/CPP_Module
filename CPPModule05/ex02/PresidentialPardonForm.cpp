@@ -1,8 +1,13 @@
 #include "PresidentialPardonForm.hpp"
 #include "Bureaucrat.hpp"
 
+PresidentialPardonForm::PresidentialPardonForm() : Form("Presidential Pardon", 25, 5), target("default") // Constructor por defecto
+{
+    std::cout << "PresidentialPardonForm default constructor called" << std::endl;
+}
+
 // Constructor
-PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("PresidentialPardonForm", 25, 5), target(target){}
+PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("Presidential Pardon", 25, 5), target(target){}
 
 // Constructor de copia
 PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& other): Form(other), target(other.target){}

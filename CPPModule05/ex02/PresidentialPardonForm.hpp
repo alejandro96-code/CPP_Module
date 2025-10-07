@@ -13,6 +13,7 @@ class PresidentialPardonForm : public Form
         std::string target;
 
     public:
+        PresidentialPardonForm(); // Constructor por defecto
         PresidentialPardonForm(const std::string& target); // Constructor
         PresidentialPardonForm(const PresidentialPardonForm& other); // Constructor de copia
         PresidentialPardonForm& operator=(const PresidentialPardonForm& other); // Operador de asignación

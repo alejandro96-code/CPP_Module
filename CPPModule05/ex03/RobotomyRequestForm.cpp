@@ -3,6 +3,11 @@
 #include <cstdlib>
 #include <ctime>
 
+RobotomyRequestForm::RobotomyRequestForm() : Form("Robotomy Request", 72, 45), target("default") // Constructor por defecto
+{
+    std::cout << "RobotomyRequestForm default constructor called" << std::endl;
+}
+
 // Constructor
 RobotomyRequestForm::RobotomyRequestForm(const std::string& target): Form("RobotomyRequestForm", 72, 45), target(target){}
 

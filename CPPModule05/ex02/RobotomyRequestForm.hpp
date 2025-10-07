@@ -13,6 +13,7 @@ class RobotomyRequestForm : public Form
         std::string target;
 
     public:
+        RobotomyRequestForm(); // Constructor por defecto
         RobotomyRequestForm(const std::string& target); // Constructor
         RobotomyRequestForm(const RobotomyRequestForm& other); // Constructor de copia
         RobotomyRequestForm& operator=(const RobotomyRequestForm& other); // Operador de asignación

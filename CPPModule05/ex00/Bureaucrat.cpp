@@ -1,5 +1,10 @@
 #include "Bureaucrat.hpp"
 
+Bureaucrat::Bureaucrat() : name("Default"), grade(150) // Constructor por defecto
+{
+    std::cout << "Bureaucrat " << this->name << " default constructor called" << std::endl;
+}
+
 Bureaucrat::Bureaucrat(const std::string& name, int grade) : name(name) // Constructor
 {
     if (grade < 1)

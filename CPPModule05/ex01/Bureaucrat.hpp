@@ -15,7 +15,8 @@ class Bureaucrat
 
     
     public:
-        Bureaucrat(const std::string& name, int grade); // Constructor por defecto
+        Bureaucrat(); // Constructor por defecto
+        Bureaucrat(const std::string& name, int grade); // Constructor por defecto parametrizado
         Bureaucrat(const Bureaucrat& other); // Constructor de copia
         Bureaucrat& operator=(const Bureaucrat& other); // Constructor de asignación
         ~Bureaucrat(); // Destructor

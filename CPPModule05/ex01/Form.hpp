@@ -16,6 +16,7 @@ class Form
         const int gradeExecute;
 
     public:
+        Form(); // Constructor por defecto
         Form(const std::string& nameForm, int gradeSigned, int gradeExecute); // Constructor
         Form(const Form& other); // Constructor de copia
         Form& operator=(const Form& other); // Operador de asignación

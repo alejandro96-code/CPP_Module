@@ -1,6 +1,12 @@
 #include "ShrubberyCreationForm.hpp"
 #include "Bureaucrat.hpp"
 
+// Constructor por defecto
+ShrubberyCreationForm::ShrubberyCreationForm() : Form("Shrubbery Creation", 145, 137), target("default")
+{
+    std::cout << "ShrubberyCreationForm default constructor called" << std::endl;
+}
+
 // Constructor
 ShrubberyCreationForm::ShrubberyCreationForm(const std::string& target): Form("ShrubberyCreationForm", 145, 137), target(target){}
 

@@ -13,6 +13,7 @@ class ShrubberyCreationForm : public Form
         std::string target;
 
     public:
+        ShrubberyCreationForm(); // Constructor por defecto
         ShrubberyCreationForm(const std::string& target); // Constructor
         ShrubberyCreationForm(const ShrubberyCreationForm& other); // Constructor de copia
         ShrubberyCreationForm& operator=(const ShrubberyCreationForm& other); // Operador de asignación
