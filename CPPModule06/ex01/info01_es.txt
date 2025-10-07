@@ -1,0 +1,23 @@
+Ejercicio : 01
+Serialización
+Directorio de entrega: ex01/
+Archivos a entregar: Makefile, *.cpp, *.{h, hpp}
+Funciones prohibidas: Ninguna
+
+Implementa una clase Serializer, que no será inicializable por el usuario de ninguna manera,
+con los siguientes métodos estáticos:
+
+uintptr_t serialize(Data* ptr);
+Toma un puntero y lo convierte al tipo entero sin signo uintptr_t.
+Data* deserialize(uintptr_t raw);
+
+Toma un parámetro entero sin signo y lo convierte a un puntero a Data.
+Escribe un programa para probar que tu clase funciona como se espera.
+
+Debes crear una estructura Data no vacía (es decir, que tenga miembros de datos).
+
+Usa serialize() en la dirección del objeto Data y pasa su valor de retorno a
+deserialize(). Luego, asegúrate de que el valor de retorno de deserialize() sea igual al
+puntero original.
+
+No olvides entregar los archivos de tu estructura Data.

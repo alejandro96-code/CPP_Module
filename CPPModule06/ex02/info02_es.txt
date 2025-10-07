@@ -1,0 +1,25 @@
+Ejercicio : 02
+Identificar tipo real
+Directorio de entrega: ex02/
+Archivos a entregar: Makefile, *.cpp, *.{h, hpp}
+Funciones prohibidas: std::typeinfo
+
+Implementa una clase Base que tenga solo un destructor virtual público. Crea tres clases vacías
+A, B, y C, que hereden públicamente de Base.
+
+Estas cuatro clases no tienen que estar diseñadas en la Forma
+Canónica Ortodoxa.
+Implementa las siguientes funciones:
+
+Base * generate(void);
+Instancia aleatoriamente A, B, o C y retorna la instancia como un puntero Base. Siéntete libre
+de usar cualquier cosa que te guste para la implementación de la elección aleatoria.
+void identify(Base* p);
+
+Imprime el tipo real del objeto apuntado por p: "A", "B", o "C".
+void identify(Base& p);
+
+Imprime el tipo real del objeto referenciado por p: "A", "B", o "C". Usar un puntero
+dentro de esta función está prohibido.
+Incluir el header typeinfo está prohibido.
+Escribe un programa para probar que todo funciona como se espera.

@@ -1,0 +1,53 @@
+Ejercicio 00
+Conversión de tipos escalares
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, *.cpp, *.{h, hpp}
+Funciones permitidas: Cualquier función para convertir de string a int, float,
+o double. Esto ayudará, pero no hará todo el trabajo.
+
+Escribe una clase ScalarConverter que contendrá solo un método estático "convert"
+que tomará como parámetro una representación en string de un literal de C++ en su forma más común
+y mostrará su valor en la siguiente serie de tipos escalares:
+
+• char
+• int
+• float
+• double
+
+Como esta clase no necesita almacenar nada en absoluto, no debe ser instanciable por los usuarios.
+Excepto para los parámetros char, solo se usará la notación decimal.
+Ejemplos de literales char: 'c', 'a', ...
+Para simplificar, ten en cuenta que no se deben usar caracteres no imprimibles como
+entradas. Si una conversión a char no es imprimible, imprime un mensaje informativo.
+Ejemplos de literales int: 0, -42, 42...
+Ejemplos de literales float: 0.0f, -4.2f, 4.2f...
+También tienes que manejar estos pseudo-literales (ya sabes, para la ciencia): -inff, +inff,
+y nanf.
+
+Ejemplos de literales double: 0.0, -4.2, 4.2...
+También tienes que manejar estos pseudo-literales (ya sabes, por diversión): -inf, +inf, y
+nan.
+
+Escribe un programa para probar que tu clase funciona como se espera.
+Primero tienes que detectar el tipo del literal pasado como parámetro, convertirlo de
+string a su tipo real, luego convertirlo explícitamente a los otros tres tipos de datos. Finalmente,
+muestra los resultados como se muestra a continuación.
+Si una conversión no tiene sentido o desborda, muestra un mensaje para informar
+al usuario que la conversión de tipo es imposible. Incluye cualquier header que necesites para
+manejar límites numéricos y valores especiales.
+
+./convert 0
+char: Non displayable
+int: 0
+float: 0.0f
+double: 0.0
+./convert nan
+char: impossible
+int: impossible
+float: nanf
+double: nan
+./convert 42.0f
+char: '*'
+int: 42
+float: 42.0f
+double: 42.0
