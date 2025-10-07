@@ -1,0 +1,33 @@
+Ejercicio 03: Al menos esto es mejor que hacer café
+
+Directorio de entrega: ex03/
+Archivos a entregar: Archivos de ejercicios anteriores + Intern.{h, hpp}, Intern.cpp
+Funciones prohibidas: Ninguna
+
+Ya que rellenar formularios todo el día sería demasiado cruel para nuestros burócratas, 
+existen becarios/internos para encargarse de esta tediosa tarea. En este ejercicio, 
+debes implementar la clase Intern. El interno no tiene nombre, ni grado, ni características 
+únicas. Lo único que les importa a los burócratas es que hagan su trabajo.
+
+Sin embargo, el interno tiene una habilidad clave: la función makeForm(). Esta función
+toma dos strings como parámetros: el primero representa el nombre de un formulario, y el
+segundo representa el objetivo (target) del formulario. Devuelve un puntero a un objeto
+AForm (correspondiente al nombre del formulario pasado como parámetro), con su objetivo
+inicializado al segundo parámetro.
+
+Debería imprimir algo como:
+Intern creates <form>
+
+Si el nombre del formulario proporcionado no existe, imprime un mensaje de error explícito.
+
+Debes evitar soluciones ilegibles y desordenadas, como usar una estructura excesiva de 
+if/elseif/else. Este tipo de enfoque no será aceptado durante el proceso de evaluación. 
+Ya no estás en la Piscina (pool). Como siempre, debes probar todo para asegurarte de que 
+funciona como se espera.
+
+Por ejemplo, el siguiente código crea un RobotomyRequestForm dirigido a "Bender":
+{
+    Intern someRandomIntern;
+    AForm* rrf;
+    rrf = someRandomIntern.makeForm("robotomy request", "Bender");
+}
