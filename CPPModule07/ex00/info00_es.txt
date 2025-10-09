@@ -1,0 +1,47 @@
+Ejercicio : 00
+
+Comienza con algunas funciones
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, main.cpp, whatever.{h, hpp}
+Funciones prohibidas: Ninguna
+
+Implementa las siguientes plantillas de funciones:
+
+• swap: Intercambia los valores de dos parámetros dados. No devuelve nada.
+• min: Compara los dos valores pasados como parámetros y devuelve el más pequeño.
+Si son iguales, devuelve el segundo.
+• max: Compara los dos valores pasados como parámetros y devuelve el más grande.
+
+Si son iguales, devuelve el segundo.
+Estas funciones pueden ser llamadas con cualquier tipo de argumento. El único requisito es
+que los dos argumentos deben tener el mismo tipo y deben soportar todos los operadores
+de comparación.
+
+Las plantillas deben estar definidas en los archivos de cabecera.
+
+Ejecutar el siguiente código:
+
+int main( void ) {
+int a = 2;
+int b = 3;
+::swap( a, b );
+std::cout << "a = " << a << ", b = " << b << std::endl;
+std::cout << "min( a, b ) = " << ::min( a, b ) << std::endl;
+std::cout << "max( a, b ) = " << ::max( a, b ) << std::endl;
+std::string c = "chaine1";
+std::string d = "chaine2";
+::swap(c, d);
+std::cout << "c = " << c << ", d = " << d << std::endl;
+std::cout << "min( c, d ) = " << ::min( c, d ) << std::endl;
+std::cout << "max( c, d ) = " << ::max( c, d ) << std::endl;
+return 0;
+}
+
+Debería mostrar:
+
+a = 3, b = 2
+min(a, b) = 2
+max(a, b) = 3
+c = chaine2, d = chaine1
+min(c, d) = chaine1
+max(c, d) = chaine2

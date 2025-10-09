@@ -1,0 +1,21 @@
+Ejercicio : 01 Iter
+Directorio de entrega: ex01/
+Archivos a entregar: Makefile, main.cpp, iter.{h, hpp}
+Funciones prohibidas: Ninguna
+
+Implementa una plantilla de función iter que tome 3 parámetros y no devuelva nada.
+• El primer parámetro es la dirección de un array.
+• El segundo es la longitud del array.
+• El tercero es una función que será llamada en cada elemento del array.
+
+Entrega un archivo main.cpp que contenga tus pruebas. Proporciona suficiente código para generar un
+ejecutable de prueba.
+
+Tu plantilla de función iter debe funcionar con cualquier tipo de array. El tercer parámetro
+puede ser una plantilla de función instanciada.
+
+La función pasada como tercer parámetro puede tomar su argumento por referencia const
+o referencia no-const, dependiendo del contexto.
+
+Piensa cuidadosamente en cómo soportar elementos const y no-const
+en tu función iter.
