@@ -9,11 +9,11 @@
 // Función 1: generate() - crea objetos aleatorios
 Base* generate(void)
 {
-    static bool seeded = false;
-    if (!seeded)
+    static bool objectType = false;
+    if (!objectType)
     {
         std::srand(std::time(NULL));
-        seeded = true;
+        objectType = true;
     }
     
     int random = std::rand() % 3;
