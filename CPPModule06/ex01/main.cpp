@@ -29,12 +29,10 @@ int main()
     std::cout << "Name: " << deserialized->name << std::endl;
     std::cout << "Value: " << deserialized->value << std::endl;
     
-    // 4. Verificar que son el mismo puntero
-    std::cout << "\n=== Verification ===" << std::endl;
     if (deserialized == &originalData)
-        std::cout << "✅ SUCCESS: Pointers are equal!" << std::endl;
+        std::cout << "✅" << std::endl;
     else
-        std::cout << "❌ ERROR: Pointers are different!" << std::endl;
+        std::cout << "❌" << std::endl;
     
     return 0;
 }

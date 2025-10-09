@@ -14,3 +14,8 @@ Data* Serializer::deserialize(uintptr_t raw)
 {
     return reinterpret_cast<Data*>(raw);
 }
+
+/*
+    reinterpret_cast se utiliza para convertirentre tipos
+    incompatibles sin la verificacion de seguridad.
+*/
