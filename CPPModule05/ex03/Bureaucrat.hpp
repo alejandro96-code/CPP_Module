@@ -5,7 +5,7 @@
 #include <iostream>
 #include <exception>
 
-class Form; // Forward declaration
+class AForm; // Forward declaration
 
 class Bureaucrat
 {
@@ -28,8 +28,8 @@ class Bureaucrat
         void incrementGrade();  // Disminuye el número (mejora el grado)
         void decrementGrade();  // Aumenta el número (empeora el grado)
         
-        void signForm(Form& form); // Firmar formularios
-        void executeForm(Form const & form) const; // Ejecutar formularios
+        void signForm(AForm& form); // Firmar formularios
+        void executeForm(AForm const & form) const; // Ejecutar formularios
         
         class GradeTooHighException : public std::exception //excepcion alta
         {

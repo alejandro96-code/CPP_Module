@@ -2,23 +2,23 @@
 #include "Bureaucrat.hpp"
 
 // Constructor por defecto
-ShrubberyCreationForm::ShrubberyCreationForm() : Form("Shrubbery Creation", 145, 137), target("default")
+ShrubberyCreationForm::ShrubberyCreationForm() : AForm("Shrubbery Creation", 145, 137), target("default")
 {
     std::cout << "ShrubberyCreationForm default constructor called" << std::endl;
 }
 
 // Constructor por paramentros
-ShrubberyCreationForm::ShrubberyCreationForm(const std::string& target): Form("ShrubberyCreationForm", 145, 137), target(target){}
+ShrubberyCreationForm::ShrubberyCreationForm(const std::string& target): AForm("ShrubberyCreationForm", 145, 137), target(target){}
 
 // Constructor de copia
-ShrubberyCreationForm::ShrubberyCreationForm(const ShrubberyCreationForm& other): Form(other), target(other.target){}
+ShrubberyCreationForm::ShrubberyCreationForm(const ShrubberyCreationForm& other): AForm(other), target(other.target){}
 
 // Operador de asignación
 ShrubberyCreationForm& ShrubberyCreationForm::operator=(const ShrubberyCreationForm& other)
 {
     if (this != &other)
     {
-        Form::operator=(other);
+        AForm::operator=(other);
         target = other.target;
     }
     return *this;
@@ -36,7 +36,7 @@ void ShrubberyCreationForm::execute(const Bureaucrat& executor) const
     }
     if (executor.getGrade() > getGradeToExecute())
     {
-        throw Form::GradeTooLowException();
+        throw AForm::GradeTooLowException();
     }
     
     // Crear el archivo <target>_shrubbery

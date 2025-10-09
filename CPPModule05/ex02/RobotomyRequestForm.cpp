@@ -3,23 +3,23 @@
 #include <cstdlib>
 #include <ctime>
 
-RobotomyRequestForm::RobotomyRequestForm() : Form("Robotomy Request", 72, 45), target("default") // Constructor por defecto
+RobotomyRequestForm::RobotomyRequestForm() : AForm("Robotomy Request", 72, 45), target("default") // Constructor por defecto
 {
     std::cout << "RobotomyRequestForm default constructor called" << std::endl;
 }
 
 // Constructor por paramentros
-RobotomyRequestForm::RobotomyRequestForm(const std::string& target): Form("RobotomyRequestForm", 72, 45), target(target){}
+RobotomyRequestForm::RobotomyRequestForm(const std::string& target): AForm("RobotomyRequestForm", 72, 45), target(target){}
 
 // Constructor de copia
-RobotomyRequestForm::RobotomyRequestForm(const RobotomyRequestForm& other): Form(other), target(other.target){}
+RobotomyRequestForm::RobotomyRequestForm(const RobotomyRequestForm& other): AForm(other), target(other.target){}
 
 // Operador de asignación
 RobotomyRequestForm& RobotomyRequestForm::operator=(const RobotomyRequestForm& other)
 {
     if (this != &other)
     {
-        Form::operator=(other);
+        AForm::operator=(other);
         target = other.target;
     }
     return *this;
@@ -37,7 +37,7 @@ void RobotomyRequestForm::execute(const Bureaucrat& executor) const
     }
     if (executor.getGrade() > getGradeToExecute())
     {
-        throw Form::GradeTooLowException();
+        throw AForm::GradeTooLowException();
     }
     
     std::cout << "* drilling noises *" << std::endl;

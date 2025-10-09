@@ -31,23 +31,23 @@ Intern::~Intern()
 }
 
 // Métodos auxiliares para crear formularios
-Form* Intern::createShrubberyCreationForm(const std::string& target)
+AForm* Intern::createShrubberyCreationForm(const std::string& target)
 {
     return new ShrubberyCreationForm(target);
 }
 
-Form* Intern::createRobotomyRequestForm(const std::string& target)
+AForm* Intern::createRobotomyRequestForm(const std::string& target)
 {
     return new RobotomyRequestForm(target);
 }
 
-Form* Intern::createPresidentialPardonForm(const std::string& target)
+AForm* Intern::createPresidentialPardonForm(const std::string& target)
 {
     return new PresidentialPardonForm(target);
 }
 
 // Método principal que crea formularios
-Form* Intern::makeForm(const std::string& formName, const std::string& target)
+AForm* Intern::makeForm(const std::string& formName, const std::string& target)
 {
     // Array de nombres de formularios válidos
     std::string formNames[3] = {
@@ -57,7 +57,7 @@ Form* Intern::makeForm(const std::string& formName, const std::string& target)
     };
     
     // Array de punteros a funciones para crear formularios
-    Form* (Intern::*formCreators[3])(const std::string&) = {
+    AForm* (Intern::*formCreators[3])(const std::string&) = {
         &Intern::createShrubberyCreationForm,
         &Intern::createRobotomyRequestForm,
         &Intern::createPresidentialPardonForm

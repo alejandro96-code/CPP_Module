@@ -58,7 +58,7 @@ void Bureaucrat::decrementGrade() // Decrementar grado
     this->grade++;
 }
 
-void Bureaucrat::signForm(Form& form) // Método para firmar formularios
+void Bureaucrat::signForm(AForm& form) // Método para firmar formularios
 {
     try
     {
@@ -71,7 +71,7 @@ void Bureaucrat::signForm(Form& form) // Método para firmar formularios
     }
 }
 
-void Bureaucrat::executeForm(Form const & form) const // Método para ejecutar formularios
+void Bureaucrat::executeForm(AForm const & form) const // Método para ejecutar formularios
 {
     try
     {

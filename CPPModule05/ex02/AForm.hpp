@@ -1,5 +1,5 @@
-#ifndef FORM_HPP
-#define FORM_HPP
+#ifndef AFORM_HPP
+#define AFORM_HPP
 
 #include <string>
 #include <iostream>
@@ -8,7 +8,7 @@
 //debido al metodo beSigned que necesita un objeto burocrata
 class Bureaucrat;
 
-class Form
+class AForm
 {
     private:
         const std::string nameForm;
@@ -17,11 +17,11 @@ class Form
         const int gradeExecute;
 
     public:
-        Form(); // Constructor por defecto
-        Form(const std::string& nameForm, int gradeSigned, int gradeExecute); // Constructor
-        Form(const Form& other); // Constructor de copia
-        Form& operator=(const Form& other); // Operador de asignación
-        ~Form(); // Destructor
+        AForm(); // Constructor por defecto
+        AForm(const std::string& nameForm, int gradeSigned, int gradeExecute); // Constructor
+        AForm(const AForm& other); // Constructor de copia
+        AForm& operator=(const AForm& other); // Operador de asignación
+        virtual ~AForm(); // Destructor virtual
 
         // Getters
         std::string getName() const;
@@ -46,6 +46,6 @@ class Form
         };
 };
 
-std::ostream& operator<<(std::ostream& out, const Form& form); // Operador <<
+std::ostream& operator<<(std::ostream& out, const AForm& form); // Operador <<
 
 #endif

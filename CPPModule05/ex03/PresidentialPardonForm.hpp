@@ -7,7 +7,7 @@
 #include <iostream>
 #include <fstream>
 
-class PresidentialPardonForm : public Form
+class PresidentialPardonForm : public AForm
 {
     private:
         std::string target;

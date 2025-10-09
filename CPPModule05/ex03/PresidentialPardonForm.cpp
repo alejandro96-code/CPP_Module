@@ -2,23 +2,23 @@
 #include "Bureaucrat.hpp"
 
 // Constructor por defecto
-PresidentialPardonForm::PresidentialPardonForm() : Form("Presidential Pardon", 25, 5), target("default")
+PresidentialPardonForm::PresidentialPardonForm() : AForm("Presidential Pardon", 25, 5), target("default")
 {
     std::cout << "PresidentialPardonForm default constructor called" << std::endl;
 }
 
 // Constructor
-PresidentialPardonForm::PresidentialPardonForm(const std::string& target): Form("Presidential Pardon", 25, 5), target(target){}
+PresidentialPardonForm::PresidentialPardonForm(const std::string& target): AForm("Presidential Pardon", 25, 5), target(target){}
 
 // Constructor de copia
-PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& other): Form(other), target(other.target){}
+PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& other): AForm(other), target(other.target){}
 
 // Operador de asignación
 PresidentialPardonForm& PresidentialPardonForm::operator=(const PresidentialPardonForm& other)
 {
     if (this != &other)
     {
-        Form::operator=(other);
+        AForm::operator=(other);
         target = other.target;
     }
     return *this;
@@ -36,7 +36,7 @@ void PresidentialPardonForm::execute(const Bureaucrat& executor) const
     }
     if (executor.getGrade() > getGradeToExecute())
     {
-        throw Form::GradeTooLowException();
+        throw AForm::GradeTooLowException();
     }
     
     std::cout << target << " has been pardoned by Zaphod Beeblebrox" << std::endl;

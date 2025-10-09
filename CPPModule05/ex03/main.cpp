@@ -15,7 +15,7 @@ int main()
     // Becario crea shrubbery formulario
     try
     {
-        Form* formulario_shrubbery = becarioAlex.makeForm("shrubbery creation", "Josefa");
+        AForm* formulario_shrubbery = becarioAlex.makeForm("shrubbery creation", "Josefa");
         if (formulario_shrubbery)
         {
             std::cout << *formulario_shrubbery << std::endl;
@@ -33,7 +33,7 @@ int main()
     // Becario crea robotomy formulario
     try
     {
-        Form* formulario_del_Robot = becarioAlex.makeForm("robotomy request", "Carlota");
+        AForm* formulario_del_Robot = becarioAlex.makeForm("robotomy request", "Carlota");
         if (formulario_del_Robot)
         {
             std::cout << *formulario_del_Robot << std::endl;
@@ -52,7 +52,7 @@ int main()
     // Becario crea robotomy formulario
     try
     {
-        Form* formulario_del_Presi = becarioAlex.makeForm("presidential pardon", "Javier");
+        AForm* formulario_del_Presi = becarioAlex.makeForm("presidential pardon", "Javier");
         if (formulario_del_Presi)
         {
             std::cout << *formulario_del_Presi << std::endl;
@@ -70,7 +70,7 @@ int main()
     // formulario invalido
     try
     {
-        Form* formulario_invalido = becarioAlex.makeForm("formulario invalido", "Ana");
+        AForm* formulario_invalido = becarioAlex.makeForm("formulario invalido", "Ana");
         if (formulario_invalido)
         {
             std::cout << *formulario_invalido << std::endl;
