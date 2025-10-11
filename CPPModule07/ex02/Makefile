@@ -1,10 +1,8 @@
 # Variables
-NAME = identify
+NAME = array
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = 	main.cpp \
-		Base.cpp \
-		Functions.cpp \
+SRCS = 	main.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 
@@ -16,9 +14,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando identify...$(RESET)"
+	@echo "$(YELLOW)Compilando array...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡Identify compilado!$(RESET)"
+	@echo "$(GREEN)¡Array compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -29,9 +27,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando identify...$(RESET)"
+	@echo "$(YELLOW)Limpiando array...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Identify limpiado!$(RESET)"
+	@echo "$(GREEN)¡Array limpiado!$(RESET)"
 
 re: fclean all
 

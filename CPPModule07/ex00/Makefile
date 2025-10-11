@@ -1,9 +1,8 @@
 # Variables
-NAME = convert
+NAME = whatever
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 SRCS = 	main.cpp \
-		ScalarConverter.cpp \
 
 OBJS = $(SRCS:.cpp=.o)
 
@@ -15,9 +14,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando convert...$(RESET)"
+	@echo "$(YELLOW)Compilando whatever...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)convert compilado!$(RESET)"
+	@echo "$(GREEN)¡Whatever compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -28,9 +27,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando convert...$(RESET)"
+	@echo "$(YELLOW)Limpiando whatever...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Convert limpiado!$(RESET)"
+	@echo "$(GREEN)¡Whatever limpiado!$(RESET)"
 
 re: fclean all
 

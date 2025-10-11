@@ -1,9 +1,8 @@
 # Variables
-NAME = serializer
+NAME = iter
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = 	main.cpp \
-		Serializer.cpp \
+SRCS = main.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 
@@ -15,9 +14,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando serializer...$(RESET)"
+	@echo "$(YELLOW)Compilando iter...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡Serializer compilado!$(RESET)"
+	@echo "$(GREEN)¡Iter compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -28,9 +27,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando serializer...$(RESET)"
+	@echo "$(YELLOW)Limpiando iter...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Serializer limpiado!$(RESET)"
+	@echo "$(GREEN)¡Iter limpiado!$(RESET)"
 
 re: fclean all
 

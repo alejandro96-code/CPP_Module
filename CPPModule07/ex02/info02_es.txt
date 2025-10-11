@@ -5,8 +5,8 @@ y archivo opcional: Array.tpp
 
 Funciones prohibidas: Ninguna
 Desarrolla una clase plantilla Array que contenga elementos de tipo T e implemente
-
 el siguiente comportamiento y funciones:
+
 • Constructor sin parámetros: Crea un array vacío.
 
 • Constructor con un unsigned int n como parámetro: Crea un array de n elementos inicializados por defecto.
