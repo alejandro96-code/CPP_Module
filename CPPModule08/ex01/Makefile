@@ -1,8 +1,11 @@
 # Variables
-NAME = iter
+NAME = span
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = main.cpp \
+SRCS = 	main.cpp \
+		Span.cpp \
+
+
 OBJS = $(SRCS:.cpp=.o)
 
 # Colores
@@ -13,9 +16,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando iter...$(RESET)"
+	@echo "$(YELLOW)Compilando span...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡Iter compilado!$(RESET)"
+	@echo "$(GREEN)¡Span compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -26,9 +29,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando iter...$(RESET)"
+	@echo "$(YELLOW)Limpiando span...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Iter limpiado!$(RESET)"
+	@echo "$(GREEN)¡Span limpiado!$(RESET)"
 
 re: fclean all
 
