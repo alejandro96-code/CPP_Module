@@ -1,0 +1,21 @@
+Ejercicio : 00
+Búsqueda fácil
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, main.cpp, easyfind.{h, hpp}
+y archivo opcional: easyfind.tpp
+Funciones prohibidas: Ninguna
+
+Un primer ejercicio fácil es la forma de empezar con buen pie.
+
+Escribe una plantilla de función easyfind que acepte un tipo T. Toma dos parámetros:
+el primero es de tipo T, y el segundo es un entero.
+
+Asumiendo que T es un contenedor de enteros, esta función tiene que encontrar la primera 
+ocurrencia del segundo parámetro en el primer parámetro.
+
+Si no se encuentra ninguna ocurrencia, puedes lanzar una excepción o devolver un valor 
+de error de tu elección. Si necesitas algo de inspiración, analiza cómo se comportan los 
+contenedores estándar.
+
+Por supuesto, implementa y entrega tus propias pruebas para asegurar que todo funciona 
+como se espera.

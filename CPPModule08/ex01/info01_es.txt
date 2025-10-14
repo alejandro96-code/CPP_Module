@@ -1,0 +1,28 @@
+Ejercicio : 01
+Span
+Directorio de entrega: ex01/
+Archivos a entregar: Makefile, main.cpp, Span.{h, hpp}, Span.cpp
+Funciones prohibidas: Ninguna
+
+Desarrolla una clase Span que pueda almacenar un máximo de N enteros. N es una variable
+unsigned int y será el único parámetro pasado al constructor.
+
+Esta clase tendrá una función miembro llamada addNumber() para añadir un solo número
+al Span. Se usará para llenarlo. Cualquier intento de añadir un nuevo elemento si ya
+hay N elementos almacenados debe lanzar una excepción.
+
+A continuación, implementa dos funciones miembro: shortestSpan() y longestSpan()
+Estas encontrarán respectivamente el intervalo más corto o el intervalo más largo (o distancia,
+si lo prefieres) entre todos los números almacenados, y lo devolverán. Si no hay números
+almacenados, o solo uno, no se puede encontrar ningún intervalo. Por lo tanto, lanza una excepción.
+
+Por supuesto, escribirás tus propias pruebas, y serán mucho más exhaustivas que las
+de abajo. Prueba tu Span con al menos 10,000 números. Más sería incluso mejor.
+
+Por último pero no menos importante, sería maravilloso llenar tu Span usando un rango de iteradores.
+Hacer miles de llamadas a addNumber() es tan molesto. Implementa una función miembro
+para añadir múltiples números a tu Span en una sola llamada.
+
+Si no tienes ni idea, estudia los Contenedores. Algunas funciones miembro
+toman un rango de iteradores para añadir una secuencia de
+elementos al contenedor.

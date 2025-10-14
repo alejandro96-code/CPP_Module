@@ -1,0 +1,27 @@
+Ejercicio : 02
+Abominación mutante
+Directorio de entrega: ex02/
+Archivos a entregar: Makefile, main.cpp, MutantStack.{h, hpp}
+y archivo opcional: MutantStack.tpp
+Funciones prohibidas: Ninguna
+
+Ahora, es hora de pasar a cosas más serias. Vamos a desarrollar algo extraño.
+
+El contenedor std::stack es muy agradable. Desafortunadamente, es uno de los únicos
+Contenedores STL que NO es iterable. Eso es una pena.
+
+Pero ¿por qué deberíamos aceptar esto? Especialmente si podemos tomarnos la libertad de
+destrozar el stack original para crear las características faltantes.
+
+Para reparar esta injusticia, tienes que hacer el contenedor std::stack iterable.
+
+Escribe una clase MutantStack. Se implementará en términos de un std::stack.
+Ofrecerá todas sus funciones miembro, más una característica adicional: iteradores.
+
+Por supuesto, escribirás y entregarás tus propias pruebas para asegurar que todo funciona
+como se espera.
+
+Si lo ejecutas una primera vez con tu MutantStack, y una segunda vez reemplazando el
+MutantStack con, por ejemplo, un std::list, las dos salidas deberían ser las mismas. Por
+supuesto, al probar otro contenedor, actualiza el código de abajo con las funciones
+miembro correspondientes (push() puede convertirse en push_back()).
