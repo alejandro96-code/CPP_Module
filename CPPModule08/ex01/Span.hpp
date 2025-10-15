@@ -34,7 +34,7 @@ public:
     class SpanFullException : public std::exception {
     public:
         virtual const char* what() const throw() {
-            return "Span is full, cannot add more numbers";
+            return "Span is full, can't add more numbers";
         }
     };
 

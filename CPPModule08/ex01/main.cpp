@@ -21,9 +21,10 @@ int main()
 
     //Error: faltal numero para hacer las operaciones
     try {
-        Span sp = Span(1);
-        sp.addNumber(69);
-        std::cout << "El intervalo corto es: " << sp.shortestSpan() << std::endl;
+        Span sp = Span(2);
+        sp.addNumber(42);
+        int shortest = sp.shortestSpan();
+        std::cout << "El intervalo corto es: " << shortest << std::endl;
         std::cout << "El intervalo largo es: " << sp.longestSpan() << std::endl;
     } catch (std::exception& e)
     {

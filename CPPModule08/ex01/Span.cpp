@@ -1,7 +1,5 @@
 #include "Span.hpp"
-#include <algorithm>
 #include <climits>
-
 
 Span::Span(unsigned int N) : _maxSize(N) {} // Constructor
 Span::Span(const Span& other) : _maxSize(other._maxSize), _numbers(other._numbers) {} // Constructor de copia
