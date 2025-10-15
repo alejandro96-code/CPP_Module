@@ -1,8 +1,8 @@
 # Variables
-NAME = array
+NAME = mutantStack
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-SRCS = 	main.cpp \
+SRCS = main.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 
@@ -14,9 +14,9 @@ RESET = \033[0m
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@echo "$(YELLOW)Compilando array...$(RESET)"
+	@echo "$(YELLOW)Compilando mutantStack...$(RESET)"
 	@$(CXX) $(CXXFLAGS) -o $(NAME) $(OBJS)
-	@echo "$(GREEN)¡Array compilado!$(RESET)"
+	@echo "$(GREEN)¡MutantStack compilado!$(RESET)"
 
 %.o: %.cpp
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
@@ -27,9 +27,9 @@ clean:
 	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando array...$(RESET)"
+	@echo "$(YELLOW)Limpiando mutantStack...$(RESET)"
 	@rm -f $(NAME)
-	@echo "$(GREEN)¡Array limpiado!$(RESET)"
+	@echo "$(GREEN)¡MutantStack limpiado!$(RESET)"
 
 re: fclean all
 

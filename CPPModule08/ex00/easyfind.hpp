@@ -51,7 +51,7 @@ typename T::iterator easyfind(T& container, int value)
             std::map -> contiene valor y clave unica
             std::multimap -> contiene valor y puede tener duplicados
 
-        Adaptadores de Contenedores: Proporcionan interfaces especializadas sobre otros contenedores.
+        Adaptadores de Contenedores: Proporcionan interfaces especializadas sobre otros contenedores No iterables.
 
             std::stack -> Almacena uno segun la regla LIFO (Last In, First Out)
             std::queue -> Almacena uno segun la regla FIFO (Fast In, First Out)
