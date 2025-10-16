@@ -1,0 +1,67 @@
+Ejercicio: 00
+Intercambio de Bitcoin (Bitcoin Exchange)
+Directorio de entrega: ex00/
+Archivos a entregar: Makefile, main.cpp, BitcoinExchange.{cpp, hpp}
+Funciones prohibidas: Ninguna
+
+Debes crear un programa que muestre el valor de una cierta cantidad de bitcoin
+en una fecha determinada.
+
+Este programa debe usar una base de datos en formato CSV que representará el precio
+del bitcoin a lo largo del tiempo. Esta base de datos se proporciona con este ejercicio.
+
+El programa tomará como entrada una segunda base de datos, que almacena las diferentes
+precios/fechas a evaluar.
+
+Tu programa debe respetar estas reglas:
+• El nombre del programa es btc.
+• Tu programa debe tomar un archivo como argumento.
+• Cada línea en este archivo debe usar el siguiente formato: "fecha | valor".
+• Una fecha válida siempre estará en el siguiente formato: Año-Mes-Día.
+• Un valor válido debe ser un número flotante o un entero positivo, entre 0 y 1000.
+
+Debes usar al menos un contenedor en tu código para validar este
+ejercicio. Debes manejar los posibles errores con un mensaje de error
+apropiado.
+
+Aquí hay un ejemplo de un archivo input.txt:
+
+$> head input.txt
+date | value
+2011-01-03 | 3
+2011-01-03 | 2
+2011-01-03 | 1
+2011-01-03 | 1.2
+2011-01-09 | 1
+2012-01-11 | -1
+2001-42-42
+2012-01-11 | 1
+2012-01-11 | 2147483648
+$>
+
+Tu programa usará el valor en tu archivo de entrada.
+Tu programa debe mostrar en la salida estándar el resultado del valor multiplicado
+por la tasa de cambio según la fecha indicada en tu base de datos.
+
+Si la fecha usada en la entrada no existe en tu BD entonces debes
+usar la fecha más cercana contenida en tu BD. Ten cuidado de usar la
+fecha inferior y no la superior.
+
+El siguiente es un ejemplo del uso del programa:
+
+$> ./btc
+Error: could not open file.
+$> ./btc input.txt
+2011-01-03 => 3 = 0.9
+2011-01-03 => 2 = 0.6
+2011-01-03 => 1 = 0.3
+2011-01-03 => 1.2 = 0.36
+2011-01-09 => 1 = 0.32
+Error: not a positive number.
+Error: bad input => 2001-42-42
+2012-01-11 => 1 = 7.1
+Error: too large a number.
+$>
+
+Advertencia: El(Los) contenedor(es) que uses para validar este ejercicio
+ya no podrán ser usados para el resto de este módulo.

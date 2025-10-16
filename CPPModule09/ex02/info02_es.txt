@@ -1,0 +1,70 @@
+Ejercicio: 02
+PmergeMe (Ordenamiento Merge-Insert)
+Directorio de entrega: ex02/
+Archivos a entregar: Makefile, main.cpp, PmergeMe.{cpp, hpp}
+Funciones prohibidas: Ninguna
+
+Debes crear un programa con estas restricciones:
+• El nombre del programa es PmergeMe.
+• Tu programa debe ser capaz de usar una secuencia de enteros positivos como argumento.
+• Tu programa debe usar el algoritmo de ordenamiento merge-insert para ordenar la
+  secuencia de enteros positivos.
+
+Para aclarar, sí, necesitas usar el algoritmo Ford-Johnson.
+(fuente: Art Of Computer Programming, Vol.3. Merge Insertion,
+Página 184.)
+
+• Si ocurre un error durante la ejecución del programa, se debe mostrar un mensaje
+  de error en la salida de error estándar.
+
+Debes usar al menos dos contenedores diferentes en tu código para
+validar este ejercicio. Tu programa debe ser capaz de manejar al
+menos 3000 enteros diferentes.
+
+Es muy recomendable implementar tu algoritmo para cada contenedor
+y por lo tanto evitar usar una función genérica.
+
+Aquí hay algunas pautas adicionales sobre la información que debes mostrar línea por línea
+en la salida estándar:
+• En la primera línea debes mostrar un texto explícito seguido de la secuencia de
+  enteros positivos sin ordenar.
+• En la segunda línea debes mostrar un texto explícito seguido de la secuencia de
+  enteros positivos ordenada.
+• En la tercera línea, debes mostrar un mensaje explícito indicando el tiempo tomado
+  por tu algoritmo, especificando el primer contenedor usado para ordenar la secuencia
+  de enteros positivos.
+• En la última línea debes mostrar un texto explícito indicando el tiempo usado por
+  tu algoritmo especificando el segundo contenedor usado para ordenar la secuencia de
+  enteros positivos.
+
+El formato para la visualización del tiempo usado para llevar a cabo
+tu ordenamiento es libre pero la precisión elegida debe permitir ver
+claramente la diferencia entre los dos contenedores usados.
+
+Aquí hay un ejemplo de uso estándar:
+
+$> ./PmergeMe 3 5 9 7 4
+Before: 3 5 9 7 4
+After: 3 4 5 7 9
+Time to process a range of 5 elements with std::[..] : 0.00031 us
+Time to process a range of 5 elements with std::[..] : 0.00014 us
+$> ./PmergeMe `shuf -i 1-100000 -n 3000 | tr "\n" " "`
+Before: 141 79 526 321 [...]
+After: 79 141 321 526 [...]
+Time to process a range of 3000 elements with std::[..] : 62.14389 us
+Time to process a range of 3000 elements with std::[..] : 69.27212 us
+$> ./PmergeMe "-1" "2"
+Error
+$> # Para usuarios de OSX:
+$> ./PmergeMe `jot -r 3000 1 100000 | tr '\n' ' '`
+[...]
+$>
+
+La indicación del tiempo es deliberadamente extraña en este ejemplo.
+Por supuesto, debes indicar el tiempo usado para realizar todas tus
+operaciones, tanto la parte de ordenamiento como la parte de gestión de datos.
+
+Advertencia: El(Los) contenedor(es) que usaste en los ejercicios anteriores
+están prohibidos aquí.
+
+La gestión de errores relacionados con duplicados queda a tu discreción.

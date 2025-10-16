@@ -1,0 +1,37 @@
+Ejercicio: 01
+RPN (Notación Polaca Inversa)
+Directorio de entrega: ex01/
+Archivos a entregar: Makefile, main.cpp, RPN.{cpp, hpp}
+Funciones prohibidas: Ninguna
+
+Debes crear un programa con estas restricciones:
+• El nombre del programa es RPN.
+• Tu programa debe tomar una expresión matemática polaca inversa como argumento.
+• Los números utilizados en esta operación y pasados como argumentos siempre serán
+  menores que 10. El cálculo en sí mismo, así como el resultado, no tienen en cuenta esta regla.
+• Tu programa debe procesar esta expresión y mostrar el resultado correcto en la
+  salida estándar.
+• Si ocurre un error durante la ejecución del programa, se debe mostrar un mensaje
+  de error en la salida de error estándar.
+• Tu programa debe ser capaz de manejar operaciones con estos tokens: "+ - / *".
+
+Debes usar al menos un contenedor en tu código para validar este
+ejercicio.
+
+No necesitas manejar paréntesis ni números decimales.
+
+Aquí hay un ejemplo de uso estándar:
+
+$> ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
+42
+$> ./RPN "7 7 * 7 -"
+42
+$> ./RPN "1 2 * 2 / 2 * 2 4 - +"
+0
+$> ./RPN "(1 + 1)"
+Error
+$>
+
+Advertencia: El(Los) contenedor(es) que usaste en el ejercicio anterior
+están prohibidos aquí. El(Los) contenedor(es) que uses para validar este
+ejercicio no podrán ser usados para el resto de este módulo.
