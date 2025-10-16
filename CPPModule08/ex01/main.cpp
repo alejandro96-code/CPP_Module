@@ -1,7 +1,6 @@
 #include <iostream>
 #include "Span.hpp"
 
-
 int main()
 {
     //Funcional, ejemplo del subject
