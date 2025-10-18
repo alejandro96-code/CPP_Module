@@ -42,8 +42,9 @@ int Rpn::performOperation(int firstvalue, int secondvalue, char operatorvalue) c
             if (secondvalue == 0)
                 throw std::runtime_error("Can't divide by zero");
             return firstvalue / secondvalue;
+        default:
+            throw std::runtime_error("Unknown operator");
     }
-    return 0;
 }
 
 /*
