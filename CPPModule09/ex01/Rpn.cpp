@@ -75,7 +75,7 @@ void Rpn::evaluate(const std::string& expression)
             if (_stack.size() < 2)
                 throw std::runtime_error("Invalid expression");
             
-            //(IMPORTANTE: Saca los 2 ultimos numeros en orden inverso primero el second y luego first)
+            //IMPORTANTE: Saca los 2 ultimos numeros en orden inverso primero el second y luego first
             int secondvalue = _stack.top();
             _stack.pop();
             int firstvalue = _stack.top();
