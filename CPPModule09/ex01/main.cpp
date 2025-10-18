@@ -30,9 +30,9 @@ int main(int argc, char **argv)
     ./RPN                               Error: Invalid number of arguments
     ./RPN "(1 + 1)"                     Error: Invalid value
     ./RPN "1 :"                         Error: Invalid value
+    ./RPN "12 5 +"                      Error: Invalid value
     ./RPN "1 +"                         Error: Invalid expression
     ./RPN "1 1 1 1 1"                   Error: Invalid expression
     ./RPN "1 0 /"                       Error: Can't divide by zero
-
 */
 
