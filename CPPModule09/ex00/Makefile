@@ -25,10 +25,10 @@ $(NAME): $(OBJS)
 clean:
 	@echo "$(YELLOW)Limpiando archivos objeto...$(RESET)"
 	@rm -f $(OBJS)
-	@echo "$(GREEN)¡Archivos objeto bitcoin!$(RESET)"
+	@echo "$(GREEN)¡Archivos objeto limpiados!$(RESET)"
 
 fclean: clean
-	@echo "$(YELLOW)Limpiando mutantStack...$(RESET)"
+	@echo "$(YELLOW)Limpiando bitcoin...$(RESET)"
 	@rm -f $(NAME)
 	@echo "$(GREEN)¡Bitcoin limpiado!$(RESET)"
 
