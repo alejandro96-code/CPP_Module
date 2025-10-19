@@ -2,7 +2,12 @@
 #define PMERGEME_HPP
 
 #include <vector>
-#include <string>
+#include <deque>
+#include <iostream>
+#include <sstream>
+#include <stdexcept>
+#include <sys/time.h>
+#include <iomanip>
 
 class PmergeMe
 {
@@ -12,19 +17,25 @@ class PmergeMe
         PmergeMe& operator=(const PmergeMe& other); // Operador de asignación
         ~PmergeMe();  // Destructor
 
-        // Método principal para ordenar con vector
-        void sortVector(int argc, char **argv);
+        void sortVector(int argc, char **argv); //metodo principal con vector
+        void sortDeque(int argc, char **argv);  //metodo principal con deque
 
     private:
-        std::vector<int> _vector;  // Container para almacenar números
+        std::vector<int> _vector; //container vector
+        std::deque<int> _deque; //container deque
 
-        // Métodos auxiliares para el algoritmo Ford-Johnson
+        void parseArguments(int argc, char **argv); // Método de parseo
+        void printBefore() const; //metodo para pintar antes
+        void printAfter() const;  //metodo para pintar despues
+
+        // Métodos auxiliares para el algoritmo Ford-Johnson (VECTOR)
+        std::vector<int> fordJohnsonSortVector(std::vector<int> arr);
+        int binarySearchVector(const std::vector<int>& arr, int value);
         
-        void parseArguments(int argc, char **argv);           // Parsear argumentos
-        std::vector<int> fordJohnsonSort(std::vector<int> arr); // Algoritmo principal
-        int binarySearch(const std::vector<int>& arr, int value); // Búsqueda binaria
-        void printBefore() const;  // Mostrar array sin ordenar
-        void printAfter() const;   // Mostrar array ordenado
+        // Métodos auxiliares para el algoritmo Ford-Johnson (DEQUE)
+        std::deque<int> fordJohnsonSortDeque(std::deque<int> arr);
+        int binarySearchDeque(const std::deque<int>& arr, int value);
+
 };
 
 #endif
