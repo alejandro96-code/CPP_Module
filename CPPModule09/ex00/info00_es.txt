@@ -18,7 +18,7 @@ Tu programa debe respetar estas reglas:
 • Tu programa debe tomar un archivo como argumento.
 • Cada línea en este archivo debe usar el siguiente formato: "date | value".
 • Una fecha válida siempre estará en el siguiente formato: Año-Mes-Día.
-• Un valor válido debe ser un número flotante o un entero positivo, entre 0 y 1000.
+• Un valor válido debe ser un número float o un entero positivo, entre 0 y 1000.
 
 Debes usar al menos un contenedor en tu código para validar este
 ejercicio. Debes manejar los posibles errores con un mensaje de error

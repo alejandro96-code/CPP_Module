@@ -2,6 +2,7 @@
 #include <fstream>
 #include <sstream>
 #include <iostream>
+#include <iomanip>
 #include <stdexcept>
 
 BitcoinExchange::BitcoinExchange() {} // Constructor
@@ -26,7 +27,7 @@ void BitcoinExchange::loadDatabase(const std::string& filename)
 {
     std::ifstream file(filename.c_str());
     if (!file.is_open())
-        throw std::runtime_error("Error: Database file not open.");
+        throw std::runtime_error("Error: Database file not open");
 
     std::string line;
     std::getline(file, line);
@@ -111,14 +112,14 @@ bool BitcoinExchange::isValidDate(const std::string& date) const
     Usando find buscaremos nuestra fecha iterada dentro de nuestra BBDD
     Si nuestra fecha no llega al final de la bbdd coge el valor second (value)
     Si no la encuentra usamos lower_bound para buscar la fecha siguiente
-    en el caso de que la encuntra usamos -- para ir a nuestra fcha anterior.
+    en el caso de que la encuntra usamos -- para ir a nuestra fecha anterior.
     (Si no hay fecha siguiente coge la fecha del end, que es la ultima de la bbdd)
 
 */
 double BitcoinExchange::getPrice(const std::string& date) const
 {
     if (!isValidDate(date))
-        throw std::runtime_error("Error: invalid date format.");
+        throw std::runtime_error("Error: Invalid date format");
     
     std::map<std::string, double>::const_iterator iterdata = _database.find(date);
     if (iterdata != _database.end())
@@ -126,16 +127,16 @@ double BitcoinExchange::getPrice(const std::string& date) const
 
     iterdata = _database.lower_bound(date);
     if (iterdata == _database.begin())
-        throw std::runtime_error("Error: no data available for this date.");
+        throw std::runtime_error("Error: Not data available");
 
     --iterdata;
     return iterdata->second;
 }
 
-
 /*
-
     Usmos find para buscar "|" en nuestra archivo
+    Extraemos con substr la date y el value
+    Trasformamor el valor a double y empezamos a validar
     validaciones:
         - Que el formato de la entrada sea correcto
         - (No validamos la fecha porque ya tenemos una funcion)
@@ -147,7 +148,6 @@ double BitcoinExchange::getPrice(const std::string& date) const
 */
 void BitcoinExchange::validateAndProcess(const std::string& line)
 {
-    // Buscar el separador " | "
     size_t pipePos = line.find(" | ");
     if (pipePos == std::string::npos)
     {
@@ -155,11 +155,9 @@ void BitcoinExchange::validateAndProcess(const std::string& line)
         return;
     }
 
-    // Extraer fecha y valor
     std::string date = line.substr(0, pipePos);
     std::string valueStr = line.substr(pipePos + 3);
 
-    // Validar y convertir el valor
     std::stringstream ss(valueStr);
     double value;
     
@@ -185,11 +183,21 @@ void BitcoinExchange::validateAndProcess(const std::string& line)
     {
         double btcPrice = getPrice(date);
         double result = value * btcPrice;
-        std::cout << date << " => " << value << " = " << result << std::endl;
+        
+        std::cout << date << " => " << value << " = ";
+        
+        std::ios::fmtflags originalFlags = std::cout.flags();
+        std::streamsize originalPrecision = std::cout.precision();
+        
+        std::cout << std::fixed << std::setprecision(2) << result;
+        
+        std::cout.flags(originalFlags);
+        std::cout.precision(originalPrecision);
+        std::cout << std::endl;
     }
     catch (const std::exception& e)
     {
-        std::cerr << "Error: date too old " << date << std::endl;
+        std::cerr << e.what() << std::endl;
     }
 }
 
