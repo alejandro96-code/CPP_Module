@@ -11,8 +11,6 @@ Debes crear un programa con estas restricciones:
   secuencia de enteros positivos.
 
 Para aclarar, sí, necesitas usar el algoritmo Ford-Johnson.
-(fuente: Art Of Computer Programming, Vol.3. Merge Insertion,
-Página 184.)
 
 • Si ocurre un error durante la ejecución del programa, se debe mostrar un mensaje
   de error en la salida de error estándar.

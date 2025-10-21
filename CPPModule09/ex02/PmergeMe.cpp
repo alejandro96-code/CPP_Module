@@ -238,8 +238,8 @@ std::deque<int> PmergeMe::fordJohnsonSortDeque(std::deque<int> arr)
     if (arr.size() <= 1)
         return arr;
 
-    std::vector<std::pair<int, int> > pairs;
-    std::vector<size_t> labelPair;
+    std::deque<std::pair<int, int> > pairs;
+    std::deque<size_t> labelPair;
     bool hasodd = (arr.size() % 2 != 0);
     int odd = hasodd ? arr[arr.size() - 1] : 0;
     
@@ -280,6 +280,9 @@ std::deque<int> PmergeMe::fordJohnsonSortDeque(std::deque<int> arr)
     for (size_t cont1 = 0; cont1 < label.size(); cont1++)
         mainChain.push_back(label[cont1]);
     
+    // OPTIMIZACIÓN: Usar push_back en lugar de insert
+    // Recolectar todos los elementos a insertar
+    std::deque<int> toInsert;
     for (size_t cont1 = 1; cont1 < label.size(); cont1++)
     {
         size_t pairIdx = labelPair[cont1];

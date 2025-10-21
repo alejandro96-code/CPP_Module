@@ -56,3 +56,15 @@ int main(int argc, char **argv)
 
 */
 
+/*
+	Resultado
+	Vector es mucho mas dinamico debido a que su memoria en contigua
+	almacena lso datos en un unico bloque de memoria  y al accedere mediante
+	un array es muchio mas rapido
+
+	Deque es mas lento debido a que su memoria fragmentada
+	almacena varios bloques de memoria y como antes de encontrar el array 
+	tienes que encontrar el bloque, la respuesta es mas lenta.
+
+*/
+

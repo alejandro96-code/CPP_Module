@@ -8,6 +8,7 @@
 #include <stdexcept>
 #include <sys/time.h>
 #include <iomanip>
+#include <algorithm>
 
 class PmergeMe
 {
